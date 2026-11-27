@@ -28,5 +28,15 @@
       "tr": "“Ey insanlar!”",
       "de": "„O ihr Menschen!“"
     }
+  },
+  {
+    "id": "w04-bakara-30-39",
+    "file": "w04-bakara-30-39.json",
+    "week": "Woche 4",
+    "ayat": "Bakara 30–39",
+    "title": {
+      "tr": "Yeryüzünde bir halife",
+      "de": "Ein Statthalter auf der Erde"
+    }
   }
 ]

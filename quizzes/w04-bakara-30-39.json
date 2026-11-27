@@ -1,0 +1,712 @@
+{
+  "id": "w04-bakara-30-39",
+  "week": "Woche 4",
+  "ayat": "Bakara 30–39",
+  "title": {
+    "tr": "Yeryüzünde bir halife",
+    "de": "Ein Statthalter auf der Erde"
+  },
+  "questions": [
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Allah insanı yeryüzüne “halife” olarak yerleştiriyor. Bu, insan için ne anlama geliyor?",
+        "de": "Allah setzt den Menschen als „Statthalter“ (Halîfe) auf die Erde. Was bedeutet das für den Menschen?"
+      },
+      "meal": {
+        "tr": "“Hani Rabbin meleklere: ‘Ben yeryüzünde bir halife yaratacağım’ demişti.” (30)",
+        "de": "„Und als dein Herr zu den Engeln sagte: ‚Ich werde auf der Erde einen Statthalter einsetzen.‘“ (30)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Yeryüzünü Allah adına imar etmek, araştırmak ve geliştirmek: hem şeref hem ağır bir sorumluluk",
+            "de": "Die Erde in Allahs Auftrag aufbauen, erforschen und verbessern: Ehre und schwere Verantwortung zugleich"
+          }
+        },
+        {
+          "text": {
+            "tr": "Yeryüzünde istediği gibi yaşamak; dünya tamamen insanın malıdır, kimseye hesap vermez",
+            "de": "Leben, wie man will: Die Welt gehört ganz dem Menschen, er schuldet niemandem Rechenschaft"
+          }
+        },
+        {
+          "text": {
+            "tr": "Dünyadan uzak durup sadece ibadetle meşgul olmak; dünya işleri halifeye yakışmaz",
+            "de": "Sich von der Welt fernhalten und nur beten – weltliche Dinge passen nicht zum Statthalter"
+          }
+        },
+        {
+          "text": {
+            "tr": "Meleklerin yerine geçmek: onların yeryüzündeki görevini devralıp onları gereksiz kılmak",
+            "de": "Die Engel ersetzen: ihre Aufgabe auf der Erde übernehmen und sie überflüssig machen"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Halife, Allah’ın yeryüzündeki temsilcisidir: Eşyadan yararlanır, onları araştırır, değiştirir, yerin hazinelerini çıkarır. Allah insanı buna güç yetirecek şekilde yarattı. Bu büyük bir şeref ve büyük bir sorumluluktur.",
+        "de": "Der Statthalter ist Allahs Vertreter auf der Erde: Er nutzt die Dinge, erforscht sie, verändert sie und holt die Schätze der Erde hervor. Allah hat den Menschen dazu fähig erschaffen. Eine große Ehre und eine große Verantwortung."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Meleklerin bu sorusu ne idi?",
+        "de": "Was war diese Frage der Engel?"
+      },
+      "meal": {
+        "tr": "“Orada bozgunculuk yapacak, kan dökecek birini mi yaratacaksın? Oysa biz Seni hamd ile tesbih ve takdis ediyoruz.” (30)",
+        "de": "„Willst Du auf ihr einen einsetzen, der Unheil stiftet und Blut vergießt, während wir Dich lobpreisen und Deine Heiligkeit rühmen?“ (30)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Hikmeti anlamak için sorulmuş bir soru; Allah’a itiraz değil",
+            "de": "Eine Frage, um die Weisheit zu verstehen – kein Widerspruch gegen Allah"
+          }
+        },
+        {
+          "text": {
+            "tr": "Allah’ın kararına karşı çıkmak; melekler insanın yaratılmasını istemiyordu",
+            "de": "Ein Protest gegen Allahs Entscheidung – die Engel wollten den Menschen nicht"
+          }
+        },
+        {
+          "text": {
+            "tr": "Âdem’i kıskandıkları için yaptıkları bir şikâyet ve itiraz",
+            "de": "Eine Beschwerde und ein Einwand aus Neid auf Âdem"
+          }
+        },
+        {
+          "text": {
+            "tr": "İblis’in onlara fısıldadığı bir şüphe ve vesvese",
+            "de": "Ein Zweifel, den İblîs ihnen eingeflüstert hatte"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Melekler Allah’a asla karşı gelmez (Tahrîm 66:6). İnsan hakkında biraz bilgileri vardı, ama yeryüzünün insan eliyle imar edilmesindeki hikmeti bilmiyorlardı. Allah’ın cevabı: “Ben sizin bilmediğinizi bilirim.”",
+        "de": "Engel widersetzen sich Allah nie (66:6). Sie wussten etwas über den Menschen, aber nicht die Weisheit, dass die Erde durch ihn aufgebaut werden soll. Allahs Antwort: „Ich weiß, was ihr nicht wisst.“"
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Düşünce oyunu: Dünyada sadece melekler yaşasaydı kötülük olmazdı. Ama ne eksik olurdu?",
+        "de": "Gedankenspiel: Lebten nur Engel auf der Erde, gäbe es nichts Böses. Aber was würde fehlen?"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Hür seçim ve tövbe: iyiliği kötülüğe rağmen seçen ve hatasından dönen bir varlık",
+            "de": "Freie Wahl und Reue: ein Wesen, das trotz des Bösen das Gute wählt und nach Fehlern umkehrt"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hiçbir şey; kötülük olmayan bir dünya her bakımdan daha iyi ve daha mükemmel olurdu",
+            "de": "Nichts – eine Welt ohne Böses wäre in jeder Hinsicht besser und vollkommener"
+          }
+        },
+        {
+          "text": {
+            "tr": "İbadet; çünkü melekler ibadet etmez, sadece insanlar Allah’ı tesbih eder",
+            "de": "Gottesdienst – denn Engel beten nicht, nur Menschen lobpreisen Allah"
+          }
+        },
+        {
+          "text": {
+            "tr": "Düzen; çünkü melekler birbirleriyle anlaşamaz ve sürekli tartışırdı",
+            "de": "Ordnung – denn die Engel könnten sich nicht einigen und würden ständig streiten"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Melekler hep iyidir, ama seçimleri yoktur. İnsan kötülük yapabilir ve buna rağmen iyiliği seçer; hata yapınca da tövbe eder. Ayrıca araştırır, kurar, geliştirir. Meleklerin bilmediği hikmet buydu.",
+        "de": "Engel sind immer gut, aber sie haben keine Wahl. Der Mensch kann Böses tun und wählt trotzdem das Gute; nach Fehlern bereut er. Außerdem forscht, baut und entwickelt er. Das war die Weisheit, die die Engel nicht kannten."
+      }
+    },
+    {
+      "type": "tf",
+      "q": {
+        "tr": "Hadis: “Siz hiç günah işlemeseydiniz, Allah sizi giderir, günah işleyip sonra istiğfar eden bir kavim getirirdi.” (Müslim) Bu hadisin anlamı: Günah işlemek sorun değil.",
+        "de": "Hadith: „Würdet ihr nicht sündigen, würde Allah euch wegnehmen und ein Volk bringen, das sündigt und dann um Vergebung bittet.“ (Muslim) Das bedeutet: Sünden sind kein Problem."
+      },
+      "answer": false,
+      "explain": {
+        "tr": "Yanlış. Hadis günahı serbest bırakmıyor. Allah’ın, hatadan sonra kendisine dönen kulunu sevdiğini anlatıyor. Bunu Hz. Âdem’de görüyoruz.",
+        "de": "Falsch. Der Hadith erlaubt keine Sünden. Er zeigt, dass Allah den liebt, der nach einem Fehler zu Ihm zurückkehrt – so wie Âdem."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Düşünce deneyi: İnsanın eşyaya isim verme yeteneği olmasaydı ne olurdu?",
+        "de": "Gedankenexperiment: Was wäre, wenn der Mensch den Dingen keine Namen geben könnte?"
+      },
+      "meal": {
+        "tr": "“Ve Âdem’e bütün isimleri öğretti…” (31)",
+        "de": "„Und Er lehrte Âdem alle Namen …“ (31)"
+      },
+      "image": "img/hurma-araba.svg",
+      "imageAlt": {
+        "tr": "İple çekilen bir araba üstünde hurma ağacı",
+        "de": "Eine Palme auf einem Karren, der an einem Seil gezogen wird"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Bir hurma ağacından bahsetmek için onu getirmek ya da yanına gitmek gerekirdi; hayat ilkel kalırdı",
+            "de": "Um über eine Palme zu reden, müsste man sie herbringen oder zu ihr gehen – das Leben bliebe primitiv"
+          }
+        },
+        {
+          "text": {
+            "tr": "Sadece şiir ve edebiyat olmazdı; günlük hayat yine aynı kolaylıkla devam ederdi",
+            "de": "Nur Dichtung und Literatur gäbe es nicht; der Alltag liefe genauso leicht weiter"
+          }
+        },
+        {
+          "text": {
+            "tr": "İnsanlar daha az konuşur, daha az kavga eder; hayat daha sakin ve kolay olurdu",
+            "de": "Die Menschen würden weniger reden und streiten; das Leben wäre ruhiger und leichter"
+          }
+        },
+        {
+          "text": {
+            "tr": "Sadece meleklerle ve cinlerle konuşamazdık; insanlar arasında bir şey değişmezdi",
+            "de": "Wir könnten nur nicht mit Engeln und Dschinn sprechen; unter Menschen änderte sich nichts"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Seyyid Kutub: İsimler sayesinde bir kelime bir şeyin yerine geçer. Bu yetenek olmasaydı insanlar konuşmak için her şeyi yanlarına getirmek zorunda kalırdı. Dil, yazı, bilim: hepsi bu hediyenin üzerine kurulu.",
+        "de": "Sayyid Quṭb: Durch Namen steht ein Wort für eine Sache. Ohne diese Gabe müsste man alles herbeischleppen, um darüber zu reden. Sprache, Schrift, Wissenschaft: Alles baut auf diesem Geschenk auf."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Meleklerin bu cevabından ne öğreniyoruz?",
+        "de": "Was lernen wir aus dieser Antwort der Engel?"
+      },
+      "meal": {
+        "tr": "“Seni tenzih ederiz! Senin bize öğrettiğinden başka hiçbir bilgimiz yok. Şüphesiz Sen her şeyi bilensin, hikmet sahibisin.” (32)",
+        "de": "„Preis sei Dir! Wir haben kein Wissen außer dem, was Du uns gelehrt hast. Du bist ja der Allwissende und Allweise.“ (32)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Bilmediğimiz bir şeye dürüstçe “bilmiyorum” demeyi",
+            "de": "Ehrlich „Ich weiß es nicht“ zu sagen, wenn man etwas nicht weiß"
+          }
+        },
+        {
+          "text": {
+            "tr": "Her soruya mutlaka bir cevap vermeyi",
+            "de": "Auf jede Frage unbedingt eine Antwort zu geben"
+          }
+        },
+        {
+          "text": {
+            "tr": "Bilgi aramanın gereksiz olduğunu",
+            "de": "Dass es unnötig ist, nach Wissen zu suchen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Meleklerin insandan daha az akıllı olduğunu",
+            "de": "Dass Engel weniger klug sind als Menschen"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Melekler bilmediklerini açıkça itiraf ettiler ve Allah’ı tenzih ettiler. Onların görevi bu yeteneği gerektirmiyordu; bu yüzden onlara verilmemişti. Akıllı olmamakla ilgisi yok.",
+        "de": "Die Engel gaben offen zu, was sie nicht wussten, und priesen Allah. Ihre Aufgabe brauchte diese Fähigkeit nicht, darum hatten sie sie nicht bekommen. Mit Klugheit hat das nichts zu tun."
+      }
+    },
+    {
+      "type": "tf",
+      "q": {
+        "tr": "Meleklerin Hz. Âdem’e secdesi bir ibadetti.",
+        "de": "Die Niederwerfung der Engel vor Âdem war ein Gottesdienst (Anbetung)."
+      },
+      "meal": {
+        "tr": "“Hani meleklere: ‘Âdem’e secde edin’ demiştik; İblis hariç hepsi secde etti.” (34)",
+        "de": "„Und als Wir zu den Engeln sagten: ‚Werft euch vor Âdem nieder!‘, da warfen sie sich nieder, außer İblîs.“ (34)"
+      },
+      "answer": false,
+      "explain": {
+        "tr": "Yanlış. Allah emrettiği için yapılan bir saygı secdesiydi, Âdem’e ibadet değildi. İbadet sadece Allah’a yapılır.",
+        "de": "Falsch. Es war ein Zeichen von Respekt auf Allahs Befehl, keine Anbetung Âdems. Anbetung gebührt nur Allah."
+      }
+    },
+    {
+      "type": "match",
+      "time": 45,
+      "q": {
+        "tr": "İnsanı şerefli kılan üç sır: Eşleştir!",
+        "de": "Drei Geheimnisse, die den Menschen ehren: Ordne zu!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "tr": "İlim",
+            "de": "Wissen"
+          },
+          "right": {
+            "tr": "Eşyaya isim verebilmek",
+            "de": "Den Dingen Namen geben können"
+          }
+        },
+        {
+          "left": {
+            "tr": "Hür irade",
+            "de": "Freier Wille"
+          },
+          "right": {
+            "tr": "Yol ayrımında kendisi seçebilmek",
+            "de": "An der Weggabelung selbst wählen"
+          }
+        },
+        {
+          "left": {
+            "tr": "Allah’a giden yol",
+            "de": "Der Weg zu Allah"
+          },
+          "right": {
+            "tr": "Kendi çabasıyla Allah’ı bulabilmek",
+            "de": "Aus eigener Kraft Allah finden"
+          }
+        }
+      ],
+      "explain": {
+        "tr": "Kargaşa çıkarabilen bu yeni varlık, bu sırlar sayesinde meleklerden bile üstün tutuldu.",
+        "de": "Durch diese Geheimnisse wurde dieses Wesen, das Unheil stiften kann, sogar über die Engel erhoben."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "İblis Allah’ın var olduğunu biliyordu, hatta O’nunla konuştu. Yine de kâfir oldu. Neden?",
+        "de": "İblîs wusste, dass es Allah gibt, er sprach sogar mit Ihm. Trotzdem wurde er zum Kâfir. Warum?"
+      },
+      "meal": {
+        "tr": "“…İblis hariç. O kaçındı, büyüklendi ve kâfirlerden oldu.” (34)",
+        "de": "„… außer İblîs. Er weigerte sich, war hochmütig und gehörte zu den Ungläubigen.“ (34)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Allah’ın emrini kibirle reddetti; kâfir olmak için bu yeterlidir",
+            "de": "Er wies Allahs Befehl aus Hochmut zurück – das genügt, um Kâfir zu werden"
+          }
+        },
+        {
+          "text": {
+            "tr": "Allah’ı bırakıp kendine başka bir ilah edindiği ve ona taptığı için",
+            "de": "Weil er Allah verließ, sich einen anderen Gott nahm und ihn anbetete"
+          }
+        },
+        {
+          "text": {
+            "tr": "Allah’ın varlığından şüphe edip O’nu inkâr ettiği için",
+            "de": "Weil er an Allahs Existenz zweifelte und Ihn leugnete"
+          }
+        },
+        {
+          "text": {
+            "tr": "Melek değil cin olduğu için; cinler zaten kâfir olarak yaratılmıştır",
+            "de": "Weil er ein Dschinn war – Dschinn sind von Natur aus ungläubig"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kâfir olmak için Allah’ı inkâr etmek ya da başka bir ilaha tapmak gerekmez. Allah’ın emrini reddetmek yeterlidir.",
+        "de": "Um Kâfir zu werden, muss man Allah nicht leugnen oder einen anderen Gott anbeten. Es genügt, Seinen Befehl zurückzuweisen."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "İblis meleklerle birlikte anılıyor ama melek değildi. Bunu nereden biliyoruz?",
+        "de": "İblîs wird mit den Engeln genannt, war aber kein Engel. Woher wissen wir das?"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Melekler Allah’a asla karşı gelmez (66:6); İblis ise cinlerdendir, dumansız ateşten yaratıldı",
+            "de": "Engel widersetzen sich Allah nie (66:6); İblîs gehört zu den Dschinn, aus rauchlosem Feuer erschaffen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü melekler kimseye secde etmez; secde eden biri melek olamaz",
+            "de": "Weil Engel sich vor niemandem niederwerfen – wer sich niederwirft, ist kein Engel"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü İblis gökte değil yeryüzünde yaşıyordu; melekler ise sadece gökte bulunur",
+            "de": "Weil İblîs auf der Erde lebte – Engel sind nur im Himmel"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü İblis Âdem’den sonra yaratıldı ve meleklerden daha gençti",
+            "de": "Weil İblîs nach Âdem erschaffen wurde und jünger als die Engel war"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Meleklerle birlikte anılması, onların arasında yaşamasındandır. Kur’an: İblis cinlerdendir (Kehf 18:50); cinler dumansız ateşten yaratıldı (Rahmân 55:15).",
+        "de": "Er wird mit ihnen genannt, weil er unter ihnen lebte. Der Koran: İblîs gehört zu den Dschinn (18:50); die Dschinn sind aus rauchlosem Feuer erschaffen (55:15)."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "İblis burada neyi karşılaştırıyor?",
+        "de": "Was vergleicht İblîs hier?"
+      },
+      "meal": {
+        "tr": "“Ben ondan üstünüm. Beni ateşten yarattın, onu ise çamurdan.” (A’râf 7:12)",
+        "de": "„Ich bin besser als er. Mich hast Du aus Feuer erschaffen und ihn aus Lehm.“ (7:12)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Sadece yaratıldığı maddeyi; iman, amel ve ahlakı değil",
+            "de": "Nur das Material, aus dem er gemacht ist – nicht Glauben, Taten oder Charakter"
+          }
+        },
+        {
+          "text": {
+            "tr": "Kendi ibadetini Âdem’in ibadetiyle; çünkü kendisi çok daha fazla ibadet etmişti",
+            "de": "Seinen Gottesdienst mit Âdems – denn er hatte viel mehr gebetet"
+          }
+        },
+        {
+          "text": {
+            "tr": "Kendi ilmini Âdem’in ilmiyle; çünkü isimleri Âdem’den önce o öğrenmişti",
+            "de": "Sein Wissen mit Âdems – denn er hatte die Namen vor Âdem gelernt"
+          }
+        },
+        {
+          "text": {
+            "tr": "Kendi ahlakını Âdem’in ahlakıyla; çünkü Âdem’in hata yapacağını biliyordu",
+            "de": "Seinen Charakter mit Âdems – denn er wusste, dass Âdem einen Fehler machen würde"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "“Kökenim yüzünden üstünüm” diyen ilk varlık İblis’tir. Bugün de memleket, aile, para ya da “Ben onlardan daha dindarım” diye aynı söz söyleniyor. Allah’ın ölçüsü başka: “Allah katında en değerliniz, takvaca en ileri olanınızdır.” (49:13)",
+        "de": "İblîs war der Erste, der sagte: „Ich bin besser wegen meiner Herkunft.“ Heute klingt das nach Herkunft, Familie, Geld oder „Ich bin religiöser als die“. Allahs Maßstab ist ein anderer: „Der Angesehenste von euch bei Allah ist der Gottesfürchtigste.“ (49:13)"
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "İblis ile insan arasındaki savaşın asıl alanı neresidir?",
+        "de": "Wo ist das eigentliche Schlachtfeld zwischen İblîs und dem Menschen?"
+      },
+      "image": "img/kalp-savas.svg",
+      "imageAlt": {
+        "tr": "Yarısı aydınlık yarısı karanlık bir kalp ve çapraz iki kılıç",
+        "de": "Ein halb helles, halb dunkles Herz vor zwei gekreuzten Schwertern"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "İnsanın vicdanı, kalbi",
+            "de": "Das Gewissen, das Herz des Menschen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Cennet",
+            "de": "Das Paradies"
+          }
+        },
+        {
+          "text": {
+            "tr": "Gökyüzü",
+            "de": "Der Himmel"
+          }
+        },
+        {
+          "text": {
+            "tr": "Sadece gerçek savaş meydanları",
+            "de": "Nur echte Schlachtfelder"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "İnsan, Rabbine verdiği söze bağlı kalır ve Allah’ın verdiği iradeye sarılırsa kazanır. İblis’in oyunlarına boyun eğip Rabbinden uzaklaşırsa İblis kazanır.",
+        "de": "Der Mensch gewinnt, wenn er sein Versprechen an seinen Herrn hält und den Willen nutzt, den Allah ihm gab. İblîs gewinnt, wenn der Mensch seinen Tricks folgt und sich von Allah entfernt."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Cennette her şey serbestti, sadece bir ağaç yasaktı. Bu bize bugün ne hatırlatıyor?",
+        "de": "Im Paradies war alles erlaubt, nur ein Baum verboten. Woran erinnert uns das heute?"
+      },
+      "meal": {
+        "tr": "“…dilediğiniz yerden bol bol yiyin. Fakat şu ağaca yaklaşmayın; yoksa zalimlerden olursunuz.” (35)",
+        "de": "„… esst von ihm reichlich, wo immer ihr wollt. Aber nähert euch nicht diesem Baum, sonst gehört ihr zu den Ungerechten.“ (35)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Helal çok geniş, haram az; ama biz de her gün kendi “ağacımızın” önündeyiz",
+            "de": "Das Erlaubte ist riesig, das Verbotene klein – aber auch wir stehen jeden Tag vor „unserem Baum“"
+          }
+        },
+        {
+          "text": {
+            "tr": "İslam’da neredeyse her şey yasaktır; serbest olan şeyler sadece birkaç tanedir",
+            "de": "Im Islam ist fast alles verboten; erlaubt sind nur wenige Dinge"
+          }
+        },
+        {
+          "text": {
+            "tr": "Bu sadece Âdem’in hikâyesidir; bizim hayatımızla bir bağlantısı yoktur",
+            "de": "Das ist nur Âdems Geschichte und hat mit unserem Leben nichts zu tun"
+          }
+        },
+        {
+          "text": {
+            "tr": "Yasaklar sadece cennette geçerliydi; yeryüzünde artık yasak diye bir şey yoktur",
+            "de": "Verbote galten nur im Paradies; auf der Erde gibt es keine Verbote mehr"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Ağaç, insan hayatındaki “yasak” kavramını temsil ediyor. Şeytan bize hep o küçük yasağı gösterir, koca helali unutturur.",
+        "de": "Der Baum steht für das „Verbotene“ im Leben jedes Menschen. Der Satan zeigt uns immer genau das kleine Verbot und lässt uns das riesige Erlaubte vergessen."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Allah ona sadece “şu ağaç” dedi. Şeytan ise “ebedîlik ağacı” dedi. Bu hileden ne öğreniyoruz?",
+        "de": "Allah nannte ihn nur „diesen Baum“. Der Satan nannte ihn „Baum der Ewigkeit“. Was lernen wir aus diesem Trick?"
+      },
+      "meal": {
+        "tr": "Şeytan: “Ey Âdem! Sana ebedîlik ağacını ve yok olmayan bir saltanatı göstereyim mi?” (Tâhâ 20:120)",
+        "de": "Der Satan: „O Âdem, soll ich dir den Baum der Ewigkeit zeigen und eine Herrschaft, die nicht vergeht?“ (20:120)"
+      },
+      "image": "img/agac-etiket.svg",
+      "imageAlt": {
+        "tr": "Üzerinde parlak altın bir etiket asılı ağaç",
+        "de": "Ein Baum mit einem glänzenden goldenen Etikett"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Şeytan yasağı güzel bir isimle süsler; şeylere doğru isimleriyle bakmak gerekir",
+            "de": "Der Satan verpackt das Verbotene mit einem schönen Namen – man muss die Dinge beim richtigen Namen nennen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Şeytan Âdem’i zorla ağaca götürdü; Âdem’in hiçbir seçim şansı yoktu",
+            "de": "Der Satan zwang Âdem mit Gewalt zum Baum; Âdem hatte keine Wahl"
+          }
+        },
+        {
+          "text": {
+            "tr": "Ağaç gerçekten ebedî hayat veriyordu; şeytan bu konuda doğru söylüyordu",
+            "de": "Der Baum schenkte wirklich ewiges Leben; der Satan sagte die Wahrheit"
+          }
+        },
+        {
+          "text": {
+            "tr": "İsimlerin hiçbir önemi yoktur; önemli olan sadece şeyin kendisidir",
+            "de": "Namen spielen keine Rolle; es zählt nur die Sache selbst"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Allah Âdem’e ilk olarak doğru isimleri öğretti (31). Şeytanın ilk hilesi ise yanlış bir isimdi. Bugün de öyle: Gıybete “sadece doğruyu söylüyorum”, yalana “masum bir yalan” der.",
+        "de": "Allah lehrte Âdem zuerst die wahren Namen (31). Der erste Trick des Satans war ein falscher Name. Heute genauso: Lästern heißt dann „Ich sag ja nur die Wahrheit“, Lügen „nur eine kleine Notlüge“."
+      }
+    },
+    {
+      "type": "order",
+      "time": 60,
+      "q": {
+        "tr": "Hz. Âdem’in hatadan sonraki yolu: Sıraya diz!",
+        "de": "Âdems Weg nach dem Fehler: Bring ihn in die richtige Reihenfolge!"
+      },
+      "meal": {
+        "tr": "“Sonra Âdem Rabbinden birtakım kelimeler aldı; Allah da onun tövbesini kabul etti.” (37)",
+        "de": "„Dann empfing Âdem von seinem Herrn Worte, und Er nahm seine Reue an.“ (37)"
+      },
+      "items": [
+        {
+          "tr": "Şeytan ayağını kaydırdı",
+          "de": "Der Satan brachte ihn zu Fall"
+        },
+        {
+          "tr": "Fıtratı sayesinde hatasını anladı",
+          "de": "Dank seiner Fitra erkannte er seinen Fehler"
+        },
+        {
+          "tr": "Rabbinden kelimeler aldı",
+          "de": "Er empfing Worte von seinem Herrn"
+        },
+        {
+          "tr": "“Rabbimiz, biz kendimize zulmettik…” diye dua etti",
+          "de": "Er betete: „Unser Herr, wir haben uns selbst Unrecht getan …“"
+        },
+        {
+          "tr": "Allah tövbesini kabul etti",
+          "de": "Allah nahm seine Reue an"
+        }
+      ],
+      "explain": {
+        "tr": "Âlimlerin çoğuna göre Âdem’in aldığı kelimeler A’râf 7:23’teki duadır. Düştüğü yerden kalktı ve Allah’ın rahmeti onun elinden tuttu.",
+        "de": "Nach vielen Gelehrten sind die Worte das Bittgebet aus 7:23. Er stand wieder auf, und Allahs Barmherzigkeit nahm ihn bei der Hand."
+      }
+    },
+    {
+      "type": "bucket",
+      "time": 75,
+      "q": {
+        "tr": "Hata yaptıktan sonra: İblis’in yolu mu, Âdem’in yolu mu? Kartları ayır!",
+        "de": "Nach einem Fehler: der Weg von İblîs oder der Weg von Âdem? Sortiere die Karten!"
+      },
+      "buckets": [
+        {
+          "label": {
+            "tr": "🔥 İblis’in yolu",
+            "de": "Der Weg von İblîs"
+          },
+          "icon": "🔥"
+        },
+        {
+          "label": {
+            "tr": "🌱 Âdem’in yolu",
+            "de": "Der Weg von Âdem"
+          },
+          "icon": "🌱"
+        }
+      ],
+      "items": [
+        {
+          "text": {
+            "tr": "“Ben ondan üstünüm.”",
+            "de": "„Ich bin besser als er.“"
+          },
+          "bucket": 0
+        },
+        {
+          "text": {
+            "tr": "Bahane bulmak",
+            "de": "Ausreden suchen"
+          },
+          "bucket": 0
+        },
+        {
+          "text": {
+            "tr": "Kibirde direnmek",
+            "de": "Im Hochmut verharren"
+          },
+          "bucket": 0
+        },
+        {
+          "text": {
+            "tr": "“Rabbimiz, biz kendimize zulmettik…”",
+            "de": "„Unser Herr, wir haben uns selbst Unrecht getan …“"
+          },
+          "bucket": 1
+        },
+        {
+          "text": {
+            "tr": "Hatasını kabul edip yeniden kalkmak",
+            "de": "Den Fehler zugeben und wieder aufstehen"
+          },
+          "bucket": 1
+        },
+        {
+          "text": {
+            "tr": "Allah’ın rahmetine sığınmak",
+            "de": "Bei Allahs Barmherzigkeit Zuflucht suchen"
+          },
+          "bucket": 1
+        }
+      ],
+      "explain": {
+        "tr": "İkisi de hata yaptı; sadece biri tövbe etti. Hata yapmak insana özgü. Önemli olan sonrası: İblis gibi kibirde kalmak mı, Âdem gibi tövbe etmek mi?",
+        "de": "Beide haben gefehlt – nur einer bereute. Fehler sind menschlich. Entscheidend ist, was danach kommt: im Hochmut bleiben wie İblîs oder bereuen wie Âdem."
+      }
+    },
+    {
+      "type": "tf",
+      "q": {
+        "tr": "İslam’a göre her insan doğuştan Hz. Âdem’in günahını taşır.",
+        "de": "Nach dem Islam trägt jeder Mensch von Geburt an die Sünde Âdems."
+      },
+      "answer": false,
+      "explain": {
+        "tr": "Yanlış. Hz. Âdem tövbe etti, Allah da onu affetti. Her bebek tertemiz doğar; herkes sadece kendi yaptığından sorumludur: “Hiç kimse başkasının yükünü taşımaz.” (53:38)",
+        "de": "Falsch. Âdem bereute, und Allah vergab ihm. Jedes Kind wird rein geboren und trägt nur seine eigenen Taten: „Niemand trägt die Last eines anderen.“ (53:38)"
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "“Korku yok” ve “üzüntü yok”: Bu ikisi neyi anlatıyor?",
+        "de": "„Keine Furcht“ und „keine Trauer“: Was ist damit gemeint?"
+      },
+      "meal": {
+        "tr": "“Benden size bir hidayet geldiğinde, kim Benim hidayetime uyarsa onlara korku yoktur, onlar üzülmeyecekler de.” (38)",
+        "de": "„Wenn dann von Mir eine Rechtleitung zu euch kommt, dann sollen diejenigen, die Meiner Rechtleitung folgen, keine Furcht haben, und sie sollen nicht traurig sein.“ (38)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Korku gelecekten, üzüntü geçmişten: Hidayete uyan ne gelecekten korkar ne geçmişe üzülür",
+            "de": "Furcht vor der Zukunft, Trauer über die Vergangenheit: Wer der Rechtleitung folgt, fürchtet weder das Kommende noch trauert er um das Vergangene"
+          }
+        },
+        {
+          "text": {
+            "tr": "İkisi aynı anlama gelir; Kur’an vurgu için aynı şeyi iki kez söylüyor",
+            "de": "Beides bedeutet dasselbe; der Koran wiederholt es nur zur Betonung"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hidayete uyan kişi dünyada hiçbir sıkıntı ve hastalık yaşamaz",
+            "de": "Wer der Rechtleitung folgt, erlebt im Diesseits nie Not oder Krankheit"
+          }
+        },
+        {
+          "text": {
+            "tr": "Bu söz sadece meleklere söylendi; insanlar için geçerli değildir",
+            "de": "Das wurde nur zu den Engeln gesagt und gilt nicht für Menschen"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Âdem’e vaat edilen hidayet bugün elimizde: Kur’an (2. âyet: “muttakîler için bir hidayet”). Her Fâtiha’da onu istiyoruz.",
+        "de": "Die Rechtleitung, die Âdem versprochen wurde, haben wir heute in der Hand: den Koran (Vers 2: „Rechtleitung für die Gottesfürchtigen“). In jeder Fâtiha bitten wir darum."
+      }
+    }
+  ]
+}

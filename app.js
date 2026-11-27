@@ -346,6 +346,7 @@ function nextQuestion(quiz, st, aRef) {
       <div class="timer" id="timer"><div></div></div>
       <div class="q-text">${tx(q.q)}</div>
       ${q.arabic ? `<div class="q-arabic">${esc(q.arabic)}</div>` : ""}
+      ${q.meal ? `<div class="q-meal">${tx(q.meal)}</div>` : ""}
       ${q.image ? `<div class="q-media"><img src="${esc(q.image)}" alt="${esc(plain(q.imageAlt) || "")}"></div>` : ""}
       ${q.video ? `<div class="q-media"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${esc(q.video)}?rel=0" allow="encrypted-media; picture-in-picture" allowfullscreen title="Video"></iframe></div></div>` : ""}
       <div id="answer-area"></div>

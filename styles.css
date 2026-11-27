@@ -127,6 +127,8 @@ input:focus { outline: none; border-color: var(--gold); }
 .de { display: block; font-style: italic; font-weight: 400; color: #A9BDB4; font-size: .82em; margin-top: 4px; font-family: var(--font); }
 .card .de, .sortable li .de, .feedback .de, .opt .de { color: var(--muted); }
 .card.dark .de { color: #A9BDB4; }
+.q-meal { margin: 10px 0 4px; padding: 12px 14px; border-left: 4px solid var(--gold-2, #C8963E); background: rgba(246,241,231,.06); border-radius: 10px; font-family: var(--display); font-size: clamp(16px, 3.8vw, 19px); line-height: 1.45; color: #E3ECE7; }
+.q-meal .de { font-size: .85em; }
 .q-arabic { font-family: var(--arabic); font-size: 32px; text-align: center; direction: rtl; color: var(--gold-2); margin: 8px 0; }
 .q-media { margin: 12px 0; border-radius: 16px; overflow: hidden; background: #0F1E1B; }
 .q-media img { display: block; width: 100%; height: auto; max-height: 300px; object-fit: contain; }
