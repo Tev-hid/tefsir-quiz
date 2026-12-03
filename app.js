@@ -8,7 +8,7 @@ import {
   collection, getDocs, query, where
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import { firebaseConfig } from "./firebase-config.js";
-import { initLive, startLive, stopLive, refreshLive, renderLiveAdmin, renderBeamer } from "./live.js";
+import { initLive, startLive, stopLive, refreshLive, renderLiveAdmin, renderBeamer } from "./live.js?v=20261203";
 import { EMAIL_DOMAIN, ADMIN_NICKS, BASE_POINTS, SPEED_BONUS, DEFAULT_TIME } from "./settings.js";
 
 const fb = initializeApp(firebaseConfig);
