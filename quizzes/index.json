@@ -38,5 +38,15 @@
       "tr": "Yeryüzünde bir halife",
       "de": "Ein Statthalter auf der Erde"
     }
+  },
+  {
+    "id": "w05-bakara-40-48",
+    "file": "w05-bakara-40-48.json",
+    "week": "Woche 5",
+    "ayat": "Bakara 40–48",
+    "title": {
+      "tr": "“Ey İsrailoğulları!”",
+      "de": "„O Kinder Israels!“"
+    }
   }
 ]

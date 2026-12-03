@@ -1,0 +1,716 @@
+{
+  "id": "w05-bakara-40-48",
+  "week": "Woche 5",
+  "ayat": "Bakara 40–48",
+  "title": {
+    "tr": "“Ey İsrailoğulları!”",
+    "de": "„O Kinder Israels!“"
+  },
+  "questions": [
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Kur’an İsrailoğulları kıssasını başka hiçbir kıssa kadar çok anlatır. Seyyid Kutub’a göre neden?",
+        "de": "Keine Geschichte erzählt der Koran so oft wie die der Kinder Israels. Warum, laut Sayyid Qutb?"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Bu ümmeti eğitmek için: Aynı hatalara düşmesin ve halifelik görevini kaybetmesin",
+            "de": "Um diese Ummah zu erziehen: damit sie nicht dieselben Fehler macht und ihren Auftrag nicht verliert"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü Kur’an’ın asıl amacı eski kavimlerin tarihini eksiksiz kaydetmektir",
+            "de": "Weil der Koran vor allem die Geschichte alter Völker vollständig festhalten will"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü Mekke’deki müslümanlar zaten sadece bu kıssayı tanıyordu ve başka kıssa bilmiyordu",
+            "de": "Weil die Muslime in Mekka sowieso nur diese Geschichte kannten und keine andere"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü Allah onları ne yaparlarsa yapsınlar her zaman bütün kavimlerden üstün tutar",
+            "de": "Weil Allah sie immer über alle Völker stellt, ganz egal, was sie tun"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kur’an bu kıssayı bir tarih dersi olarak değil, bir ayna olarak anlatır: “Onlar” diye okuduğumuzda “biz” diye duymalıyız.",
+        "de": "Der Koran erzählt diese Geschichte nicht als Geschichtsunterricht, sondern als Spiegel: Wenn wir „sie“ lesen, sollen wir „wir“ hören."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "“İsrail” kimin lakabıdır?",
+        "de": "Wessen Beiname ist „Israel“?"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Hz. Yakub’un",
+            "de": "Der Beiname des Propheten Yaʿqûb"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hz. Musa’nın",
+            "de": "Der Beiname des Propheten Mûsâ"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hz. İbrahim’in",
+            "de": "Der Beiname des Propheten Ibrâhîm"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hz. Süleyman’ın",
+            "de": "Der Beiname des Propheten Sulaymân"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "İsrail, Hz. İbrahim’in torunu Hz. Yakub’un lakabıdır. Onun soyundan gelenlere İsrailoğulları denir.",
+        "de": "„Israel“ ist ein Beiname von Yaʿqûb, dem Enkel Ibrâhîms. Seine Nachkommen heißen Kinder Israels."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Medine’deki Yahudi kabilelerinin İslam’a ilk inananlar olması beklenirdi. Neden?",
+        "de": "Man hätte erwartet, dass die jüdischen Stämme in Medina als Erste glauben. Warum?"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Kitabı biliyorlardı ve son peygamberi bekliyorlardı",
+            "de": "Sie kannten die Schrift und warteten auf den letzten Propheten"
+          }
+        },
+        {
+          "text": {
+            "tr": "Mekke’den Peygamberimizle birlikte hicret etmişlerdi",
+            "de": "Sie waren mit dem Propheten zusammen aus Mekka ausgewandert"
+          }
+        },
+        {
+          "text": {
+            "tr": "Medine’nin en fakir ve en güçsüz kabileleriydi",
+            "de": "Sie waren die ärmsten und schwächsten Stämme Medinas"
+          }
+        },
+        {
+          "text": {
+            "tr": "Evs ve Hazrec onları buna zorlamıştı",
+            "de": "Die Stämme Aws und Khazradsch hatten sie dazu gezwungen"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kitaplarında son peygamberin özelliklerini biliyorlardı. Ama liderlerinin çoğu mevki ve gelir kaybından korktukları için reddetti. Kur’an yine de der: “Hepsi bir değildir.” (3:113)",
+        "de": "Sie kannten die Beschreibung des letzten Propheten aus ihrer Schrift. Doch viele ihrer Anführer lehnten ab, aus Angst um Stellung und Einnahmen. Der Koran sagt aber auch: „Sie sind nicht alle gleich.“ (3:113)"
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Seyyid Kutub dört ahitten bahseder (Âdem, fıtrat, İbrahim, Tur). Ona göre özü nedir?",
+        "de": "Sayyid Qutb nennt vier Bünde (Âdem, Fitra, Ibrâhîm, Ṭûr). Was ist laut ihm ihr gemeinsamer Kern?"
+      },
+      "meal": {
+        "tr": "“Bana verdiğiniz sözü tutun ki Ben de size verdiğim sözü yerine getireyim. Ve yalnız Benden korkun.” (40)",
+        "de": "„Haltet euren Bund Mir gegenüber, so halte Ich Meinen Bund euch gegenüber. Und Mich allein sollt ihr fürchten.“ (40)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Tek bir ahit: Kalp Allah’a bağlanır, bütün hayat O’na teslim edilir; bu bütün peygamberlerin dini İslam’dır",
+            "de": "Ein einziger Bund: Das Herz hängt an Allah, das ganze Leben gehört Ihm – der Islam aller Propheten"
+          }
+        },
+        {
+          "text": {
+            "tr": "Dört ayrı ahit; her biri sadece kendi zamanında ve kendi kavmi için geçerliydi",
+            "de": "Vier getrennte Bünde, die jeweils nur für ihre Zeit und ihr eigenes Volk galten"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hepsi sadece İsrailoğulları’na özel, başka hiç kimseyi bağlamayan sözlerdir",
+            "de": "Alle sind Versprechen nur für die Kinder Israels und binden sonst niemanden"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hepsi sadece belirli ibadetlerin şeklini anlatan teknik kurallardır",
+            "de": "Alle sind technische Regeln, die nur die Form bestimmter Gebete festlegen"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kutub: Bu ahitlerin özü birdir. İnsan kalbiyle Allah’a bağlanır ve bütün varlığıyla O’na teslim olur. İnsanlığın tek dini budur. Allah sözünü hep tutar; soru, bizim sözümüzü tutup tutmadığımızdır.",
+        "de": "Qutb: Im Kern ist es ein Bund. Der Mensch bindet sein Herz an Allah und gibt Ihm sein ganzes Leben. Allah hält Sein Wort immer – die Frage ist, ob wir unseres halten."
+      }
+    },
+    {
+      "type": "tf",
+      "q": {
+        "tr": "Kur’an’a göre İslam, önceki peygamberlerin getirdiği mesajlarla hiçbir ilgisi olmayan yepyeni bir dindir.",
+        "de": "Nach dem Koran ist der Islam eine ganz neue Religion, die mit den Botschaften der früheren Propheten nichts zu tun hat."
+      },
+      "meal": {
+        "tr": "“Elinizdeki Tevrat’ı doğrulayıcı olarak indirdiğim Kur’an’a inanın…” (41)",
+        "de": "„Und glaubt an das, was Ich herabgesandt habe und was bestätigt, was ihr schon habt …“ (41)"
+      },
+      "answer": false,
+      "explain": {
+        "tr": "Yanlış. Kur’an elinizdekini doğrulayan bir kitaptır (41). İslam, Âdem’den bu yana tek dinin son halkasıdır.",
+        "de": "Falsch. Der Koran bestätigt, was sie schon hatten (41). Der Islam ist das letzte Glied der einen Religion seit Âdem."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "“Âyetlerimi birkaç para karşılığında satmayın.” Sahabe ve tabiine göre bu “az bedel” nedir?",
+        "de": "„Verkauft Meine Zeichen nicht für einen geringen Preis.“ Was ist laut den Gefährten und ihren Schülern dieser „geringe Preis“?"
+      },
+      "meal": {
+        "tr": "“…âyetlerimi birkaç para karşılığında satmayın ve yalnız Benden sakının.” (41)",
+        "de": "„… verkauft Meine Zeichen nicht für einen geringen Preis, und Mich allein sollt ihr fürchten.“ (41)"
+      },
+      "image": "img/waage.svg",
+      "imageAlt": {
+        "tr": "Bir terazi: bir kefede âhiretin ışığı, diğerinde birkaç para",
+        "de": "Eine Waage: auf der einen Seite das Licht des Jenseits, auf der anderen ein paar Münzen"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Âhiretin yanında bütün dünya: mevki, makam, para, hepsi “birkaç para”dır",
+            "de": "Neben dem Jenseits die ganze Welt: Stellung, Posten, Geld – alles nur „ein paar Münzen“"
+          }
+        },
+        {
+          "text": {
+            "tr": "Sadece çok küçük miktarda para; büyük paralar için bu yasak geçerli değildir",
+            "de": "Nur sehr kleine Geldbeträge – für große Summen gilt das Verbot nicht"
+          }
+        },
+        {
+          "text": {
+            "tr": "Kitap satmak; dinî kitapları para ile satmak tamamen yasaktır",
+            "de": "Bücher verkaufen – religiöse Bücher gegen Geld zu verkaufen ist ganz verboten"
+          }
+        },
+        {
+          "text": {
+            "tr": "Sadece hahamların aldığı maaş; bunun bizimle hiçbir ilgisi yoktur",
+            "de": "Nur das Gehalt der damaligen Rabbiner – mit uns hat das nichts zu tun"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Uyarı önce mevki ve gelirini kaybetmekten korkan din adamlarına yönelikti. Ama ölçü herkes için geçerli: Âhiretin yanında dünyanın tamamı az bir bedeldir.",
+        "de": "Die Warnung ging zuerst an religiöse Anführer, die Stellung und Einnahmen verlieren wollten. Aber der Maßstab gilt für alle: Neben dem Jenseits ist die ganze Welt ein geringer Preis."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Bir âlim, sadece devletinin hoşuna giden âyetleri anlatıyor, korktuğu için gerisi hakkında susuyor. 41–42. âyetlere göre ne yapıyor?",
+        "de": "Ein Gelehrter erzählt nur die Verse, die seinem Staat gefallen, und schweigt aus Angst über den Rest. Was tut er laut den Versen 41–42?"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Allah’ın âyetlerini az bir bedele satıyor ve hakkı gizliyor; Allah’tan değil insanlardan korkuyor",
+            "de": "Er verkauft Allahs Zeichen billig und verschweigt die Wahrheit – er fürchtet Menschen statt Allah"
+          }
+        },
+        {
+          "text": {
+            "tr": "Akıllıca davranıyor; çünkü âyetlerin bir kısmını anlatmak yeterlidir",
+            "de": "Er handelt klug – es reicht ja, einen Teil der Verse zu erklären"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hiçbir şey yapmıyor; susmak hiçbir zaman günah sayılmaz",
+            "de": "Er tut nichts Falsches – Schweigen ist nie eine Sünde"
+          }
+        },
+        {
+          "text": {
+            "tr": "Sadece görevini yapıyor; âlimin işi devlete itaat etmektir",
+            "de": "Er erfüllt nur seine Pflicht – die Aufgabe eines Gelehrten ist, dem Staat zu gehorchen"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "“Yalnız Benden korkun” (41) ve “bile bile hakkı gizlemeyin” (42). Allah’ın âyetlerinin bir kısmını gizleyen, ahdi bozmuş olur.",
+        "de": "„Mich allein sollt ihr fürchten“ (41) und „verschweigt nicht die Wahrheit, wo ihr sie doch kennt“ (42). Wer einen Teil der Verse verschweigt, bricht den Bund."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Bu resim 42. âyeti anlatıyor. Ne demek istiyor?",
+        "de": "Dieses Bild erklärt Vers 42. Was will es sagen?"
+      },
+      "meal": {
+        "tr": "“Bile bile batılı hakkın üzerine örtüp hakkı gizlemeyin.” (42)",
+        "de": "„Und vermengt nicht die Wahrheit mit dem Falschen, und verschweigt nicht die Wahrheit, wo ihr sie doch kennt.“ (42)"
+      },
+      "image": "img/tinte-glas.svg",
+      "imageAlt": {
+        "tr": "İki bardak su: biri berrak, diğeri bir damla mürekkeple bulanık",
+        "de": "Zwei Gläser Wasser: eines klar, eines mit einem Tropfen Tinte getrübt"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Biraz yalan karışınca hakkın tamamına güvenilmez olur",
+            "de": "Ein bisschen Lüge genügt, und man kann der ganzen Wahrheit nicht mehr trauen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Küçük bir yalan önemli değildir, çünkü hakkın çoğu yine temiz kalır",
+            "de": "Eine kleine Lüge ist egal, denn der größte Teil der Wahrheit bleibt ja klar"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hak ve batıl karışınca her ikisi de biraz doğru olur",
+            "de": "Wenn Wahrheit und Lüge sich mischen, werden beide ein bisschen wahr"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hakkı korumak için onu hiç kimseye anlatmamak gerekir",
+            "de": "Um die Wahrheit zu schützen, darf man sie niemandem erzählen"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Bir bardak temiz suya bir damla mürekkep düşünce artık kimse içmek istemez. Bugün: yarım doğrular, bağlamından koparılmış sözler, kontrol edilmeden yayılan dedikodular.",
+        "de": "Ein Tropfen Tinte, und niemand will das Wasser mehr trinken. Heute: Halbwahrheiten, Zitate ohne Zusammenhang, Gerüchte, die ungeprüft weitergeleitet werden."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Allah “hakkı gizlemeyin” emrini namaz ve zekâtla aynı sırada sayıyor. Bu neyi gösterir?",
+        "de": "Allah nennt „Verschweigt die Wahrheit nicht“ in einer Reihe mit Gebet und Zakât. Was zeigt das?"
+      },
+      "meal": {
+        "tr": "“…hakkı gizlemeyin. Namazı kılın, zekâtı verin ve rükûa varanlarla birlikte siz de rükûa varın.” (42–43)",
+        "de": "„… verschweigt nicht die Wahrheit, wo ihr sie doch kennt. Und verrichtet das Gebet, entrichtet die Zakât und verbeugt euch mit denen, die sich verbeugen.“ (42–43)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Hakkı söylemek, namaz ve zekât gibi açık bir görevdir; yan konu değildir",
+            "de": "Die Wahrheit zu sagen ist eine ausdrückliche Pflicht wie Gebet und Zakât – kein Nebenthema"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hakkı açıkça söyleyen kişi artık namaz kılmak ve zekât vermek zorunda değildir",
+            "de": "Wer die Wahrheit offen sagt, muss danach nicht mehr beten und keine Zakât geben"
+          }
+        },
+        {
+          "text": {
+            "tr": "Namaz ve zekât, hakkı söylemekten daha az önemlidir",
+            "de": "Gebet und Zakât sind weniger wichtig als die Wahrheit zu sagen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Bu sıralama tamamen tesadüftür; âyetlerdeki sıranın hiçbir anlamı yoktur",
+            "de": "Die Reihenfolge ist reiner Zufall – die Abfolge in den Versen bedeutet nichts"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "42 ve 43. âyetler arka arkaya gelir: hakkı gizlemeyin, namazı kılın, zekâtı verin. Hakkı söylemek dinin ayrılmaz bir parçasıdır.",
+        "de": "Die Verse 42 und 43 folgen direkt aufeinander: Verschweigt die Wahrheit nicht, verrichtet das Gebet, gebt die Zakât. Die Wahrheit zu sagen gehört fest zum Glauben."
+      }
+    },
+    {
+      "type": "tf",
+      "q": {
+        "tr": "“Rükûa varanlarla birlikte rükûa varın” emrine göre iman sadece kişisel bir meseledir; cemaatin önemi yoktur.",
+        "de": "Nach „Verbeugt euch mit denen, die sich verbeugen“ ist Glaube reine Privatsache; die Gemeinschaft ist unwichtig."
+      },
+      "meal": {
+        "tr": "“…rükûa varanlarla birlikte siz de rükûa varın.” (43)",
+        "de": "„… und verbeugt euch mit denen, die sich verbeugen.“ (43)"
+      },
+      "answer": false,
+      "explain": {
+        "tr": "Yanlış. Onlar iman kervanına, müminlerin safına katılmaya çağrılıyor. Bizim için de: Saflara gel; cemaat namazı, cami, cemaat.",
+        "de": "Falsch. Sie werden aufgerufen, in die Reihen der Gläubigen zu kommen. Auch für uns: Komm in die Reihe – Gemeinschaftsgebet, Moschee, Gemeinde."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Seyyid Kutub’a göre bir din adamı iyiliği emredip kendisi yapmazsa en büyük zarar nedir?",
+        "de": "Was ist laut Sayyid Qutb der größte Schaden, wenn ein religiöser Mensch das Gute befiehlt, es aber selbst nicht tut?"
+      },
+      "meal": {
+        "tr": "“Siz Kitab’ı okuduğunuz hâlde insanlara iyiliği emredip kendinizi unutuyor musunuz? Hiç akıl erdiremiyor musunuz?” (44)",
+        "de": "„Befehlt ihr den Menschen das Gute und vergesst euch selbst, obwohl ihr doch die Schrift lest? Begreift ihr denn nicht?“ (44)"
+      },
+      "image": "img/kerze.svg",
+      "imageAlt": {
+        "tr": "Başkalarına ışık verip kendini eriten bir mum",
+        "de": "Eine Kerze, die anderen Licht gibt und dabei selbst kleiner wird"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "İnsanlar sadece ona değil, dinin kendisine de güvenini kaybeder",
+            "de": "Die Menschen verlieren das Vertrauen nicht nur in ihn, sondern in die Religion selbst"
+          }
+        },
+        {
+          "text": {
+            "tr": "Sadece onun kendi sevabı biraz azalır; başkalarına hiçbir etkisi olmaz",
+            "de": "Nur seine eigene Belohnung wird etwas kleiner – auf andere hat es keine Wirkung"
+          }
+        },
+        {
+          "text": {
+            "tr": "İnsanlar onun sözlerini daha dikkatli dinlemeye başlar",
+            "de": "Die Menschen hören ihm dann noch aufmerksamer zu"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hiçbir zarar yoktur, çünkü önemli olan sözün güzelliğidir",
+            "de": "Es gibt keinen Schaden, denn es zählt nur, wie schön die Worte sind"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "İnsanlar güzel sözler ve çirkin davranışlar görünce şaşırır; önce konuşana, sonra dine güvenlerini kaybederler. İnanan bir kalpten çıkmayan söz ölü ve soğuktur.",
+        "de": "Die Leute sehen schöne Worte und hässliche Taten. Zuerst verlieren sie das Vertrauen in den Sprecher, dann in die Religion. Ein Wort ohne glaubendes Herz ist tot und kalt."
+      }
+    },
+    {
+      "type": "tf",
+      "q": {
+        "tr": "Seyyid Kutub’a göre 44. âyet sadece o zamanki İsrailoğulları âlimleri için geçerlidir.",
+        "de": "Laut Sayyid Qutb gilt Vers 44 nur für die Gelehrten der Kinder Israels von damals."
+      },
+      "answer": false,
+      "explain": {
+        "tr": "Yanlış. Kutub açıkça söyler: Bu âyet belirli bir kavme özel değildir; her insanda, özellikle dindar insanlarda olan bir tehlikeyi anlatır. Bizim için de geçerlidir.",
+        "de": "Falsch. Qutb sagt ausdrücklich: Der Vers gilt nicht nur einem Volk. Er beschreibt eine Gefahr in jedem Menschen, besonders in religiösen – also auch in uns."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Düşünce oyunu: A öğretmeni dürüstlük hakkında çok güzel konuşur ama parada dürüst değildir. B öğretmeni basit konuşur ama söylediğini yaşar. Kutub’a göre kimin sözü daha etkilidir?",
+        "de": "Gedankenspiel: Lehrer A spricht wunderschön über Ehrlichkeit, ist beim Geld aber unehrlich. Lehrer B spricht einfach, lebt aber, was er sagt. Wessen Worte wirken laut Qutb stärker?"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "B’nin; çünkü söz gücünü parlaklığından değil, doğruluğundan alır",
+            "de": "Die von B – denn Worte bekommen ihre Kraft nicht vom Glanz, sondern von der Wahrheit"
+          }
+        },
+        {
+          "text": {
+            "tr": "A’nın; çünkü insanları en çok güzel ve etkileyici sözler ikna eder",
+            "de": "Die von A – denn schöne, mitreißende Worte überzeugen die Menschen am meisten"
+          }
+        },
+        {
+          "text": {
+            "tr": "İkisi de aynı; sözün kimden geldiğinin hiçbir önemi yoktur",
+            "de": "Beide gleich – es spielt keine Rolle, von wem die Worte kommen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hiçbirinin; çünkü din sadece kitaptan öğrenilir, öğretmenden değil",
+            "de": "Keine – Religion lernt man nur aus Büchern, nicht von Lehrern"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Söylediğini yaşayan kişiye, sözleri parlak olmasa bile insanlar inanır. Ama söz ile davranışı birleştirmek kolay değildir: Allah’tan sürekli yardım istemek gerekir (45. âyet).",
+        "de": "Wer lebt, was er sagt, dem glauben die Menschen, auch wenn seine Worte nicht glänzen. Aber Wort und Tat zusammenzubringen ist schwer – man braucht ständig Allahs Hilfe (Vers 45)."
+      }
+    },
+    {
+      "type": "match",
+      "time": 45,
+      "q": {
+        "tr": "45–46. âyetler: Eşleştir!",
+        "de": "Verse 45–46: Ordne zu!"
+      },
+      "meal": {
+        "tr": "“Sabrederek ve namaz kılarak Allah’tan yardım dileyin…” (45)",
+        "de": "„Und sucht Hilfe in der Geduld und im Gebet …“ (45)"
+      },
+      "pairs": [
+        {
+          "left": {
+            "tr": "Sabır",
+            "de": "Geduld (Sabr)"
+          },
+          "right": {
+            "tr": "Her zor yolculuk için azık",
+            "de": "Proviant für jede schwere Strecke"
+          }
+        },
+        {
+          "left": {
+            "tr": "Namaz",
+            "de": "Gebet (Salât)"
+          },
+          "right": {
+            "tr": "Allah ile buluşma; hiç kurumayan bir pınar",
+            "de": "Das Treffen mit Allah – eine Quelle, die nie versiegt"
+          }
+        },
+        {
+          "left": {
+            "tr": "Allah’a kavuşacağını bilmek",
+            "de": "Wissen, dass man Allah begegnet"
+          },
+          "right": {
+            "tr": "Dünyayı doğru tartmak: o sadece “az bir bedel”",
+            "de": "Die Welt richtig gewichten: nur ein „geringer Preis“"
+          }
+        }
+      ],
+      "explain": {
+        "tr": "Peygamberimiz ﷺ bir şey onu sıkıştırdığında namaza sığınırdı (Ebû Dâvûd).",
+        "de": "Wenn den Propheten ﷺ etwas bedrückte, suchte er Zuflucht im Gebet (Abû Dâwûd)."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Sabır ve namazla yardım istemek kimin için ağır değildir?",
+        "de": "Für wen ist es nicht schwer, Hilfe in Geduld und Gebet zu suchen?"
+      },
+      "meal": {
+        "tr": "“Şüphesiz bu, Allah’a saygı duyanlardan başkasına ağır gelir. Onlar ki Rableriyle karşılaşacaklarını ve O’na döneceklerini bilirler.” (45–46)",
+        "de": "„Das ist freilich schwer – außer für die Demütigen, die damit rechnen, dass sie ihrem Herrn begegnen und zu Ihm zurückkehren werden.“ (45–46)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Allah’a kalpten saygı duyan ve O’na kavuşacağını bilenler için",
+            "de": "Für die, die Allah von Herzen respektieren und wissen, dass sie Ihm begegnen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çok zengin olan ve hiçbir sıkıntısı olmayanlar için",
+            "de": "Für die Reichen, die keine Sorgen haben"
+          }
+        },
+        {
+          "text": {
+            "tr": "Dinî ilmi en çok olan ve en uzun konuşabilenler için",
+            "de": "Für die mit dem meisten Wissen, die am längsten reden können"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hiç hata yapmamış olan kusursuz insanlar için",
+            "de": "Für perfekte Menschen, die nie einen Fehler gemacht haben"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "“Bu, Allah’a saygı duyanlardan (hâşiîn) başkasına ağır gelir. Onlar ki Rableriyle karşılaşacaklarını bilirler.” Kesin inanç, sabrın ve takvanın temelidir.",
+        "de": "„Das ist schwer – außer für die Demütigen, die damit rechnen, dass sie ihrem Herrn begegnen.“ Diese Gewissheit ist die Grundlage für Geduld und Gottesfurcht."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Allah İsrailoğulları’nı âlemlere üstün kıldığını hatırlatıyor. Bu üstünlük neye bağlıydı?",
+        "de": "Allah erinnert daran, dass Er die Kinder Israels bevorzugt hat. Woran hing dieser Vorzug?"
+      },
+      "meal": {
+        "tr": "“Ey İsrailoğulları! Size verdiğim nimeti ve sizi (bir zamanlar) âlemlere üstün kıldığımı hatırlayın.” (47)",
+        "de": "„O Kinder Israels, gedenkt Meiner Gunst, die Ich euch erwiesen habe, und dass Ich euch vor den Weltenbewohnern bevorzugt habe.“ (47)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Ahde bağlı kalmalarına ve görevi taşımalarına; soylarına değil",
+            "de": "Daran, dass sie den Bund hielten und den Auftrag trugen – nicht an ihrer Abstammung"
+          }
+        },
+        {
+          "text": {
+            "tr": "Sadece soylarına; bu üstünlük ne yaparlarsa yapsınlar sonsuza kadar sürer",
+            "de": "Nur an ihrer Abstammung – der Vorzug gilt für immer, egal was sie tun"
+          }
+        },
+        {
+          "text": {
+            "tr": "Sadece sayılarının çok olmasına ve güçlü ordularına",
+            "de": "Nur an ihrer großen Zahl und ihren starken Armeen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Sadece zenginliklerine ve ticaretteki başarılarına",
+            "de": "Nur an ihrem Reichtum und ihrem Erfolg im Handel"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kutub: Bu üstünlük, halifelik görevini taşıdıkları süre ile sınırlıydı. Bizim için de: “Siz insanlar için çıkarılmış en hayırlı ümmetsiniz; iyiliği emreder…” (3:110), şartlı bir üstünlük.",
+        "de": "Qutb: Der Vorzug galt, solange sie den Auftrag trugen. Für uns genauso: „Ihr seid die beste Gemeinschaft … ihr gebietet das Gute …“ (3:110) – ein Vorzug mit Bedingung."
+      }
+    },
+    {
+      "type": "bucket",
+      "time": 75,
+      "q": {
+        "tr": "48. âyet: O gün ne işe yarar, ne yaramaz? Kartları ayır!",
+        "de": "Vers 48: Was zählt an jenem Tag – und was nicht? Sortiere die Karten!"
+      },
+      "meal": {
+        "tr": "“O gün kimse kimsenin yerine bir şey ödeyemez, kimseden şefaat kabul edilmez, fidye alınmaz ve onlara yardım da edilmez.” (48)",
+        "de": "„… an dem keine Seele für eine andere etwas begleichen kann, keine Fürsprache angenommen und kein Lösegeld genommen wird und ihnen keine Hilfe zuteilwird.“ (48)"
+      },
+      "buckets": [
+        {
+          "label": {
+            "tr": "❌ İşe yaramaz",
+            "de": "Zählt nicht"
+          },
+          "icon": "❌"
+        },
+        {
+          "label": {
+            "tr": "✅ İşe yarar",
+            "de": "Zählt"
+          },
+          "icon": "✅"
+        }
+      ],
+      "items": [
+        {
+          "text": {
+            "tr": "“Annem babam müslüman”",
+            "de": "„Meine Eltern sind Muslime“"
+          },
+          "bucket": 0
+        },
+        {
+          "text": {
+            "tr": "Fidye olarak para",
+            "de": "Geld als Lösegeld"
+          },
+          "bucket": 0
+        },
+        {
+          "text": {
+            "tr": "İmansız gelen biri için aracılık",
+            "de": "Fürsprache für jemanden, der ohne Glauben kommt"
+          },
+          "bucket": 0
+        },
+        {
+          "text": {
+            "tr": "Kendi imanım",
+            "de": "Mein eigener Glaube"
+          },
+          "bucket": 1
+        },
+        {
+          "text": {
+            "tr": "Kendi salih amellerim",
+            "de": "Meine eigenen guten Taten"
+          },
+          "bucket": 1
+        },
+        {
+          "text": {
+            "tr": "Samimi tövbem",
+            "de": "Meine aufrichtige Reue"
+          },
+          "bucket": 1
+        }
+      ],
+      "explain": {
+        "tr": "Sorumluluk kişiseldir: Herkes kendisinden sorumludur. Kutub: Bu ilke insanın onurunu gösterir ve vicdanını uyanık tutar.",
+        "de": "Jeder ist für sich selbst verantwortlich. Qutb: Dieses Prinzip zeigt die Würde des Menschen und hält sein Gewissen wach."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Düşünce oyunu: 40–46. âyetlerde “Ey İsrailoğulları” yerine “Ey Müslümanlar” desek ne olur?",
+        "de": "Gedankenspiel: Was passiert, wenn wir in den Versen 40–46 statt „O Kinder Israels“ „O Muslime“ sagen?"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Âyetler bize de tam uyar: Bu uyarılar her zaman bu ümmet için de geçerlidir",
+            "de": "Die Verse passen genau auch auf uns – diese Warnungen gelten zu jeder Zeit auch für diese Ummah"
+          }
+        },
+        {
+          "text": {
+            "tr": "Âyetler hiç uymaz, çünkü müslümanlar bu hatalara asla düşmez",
+            "de": "Die Verse passen überhaupt nicht, denn Muslime machen diese Fehler nie"
+          }
+        },
+        {
+          "text": {
+            "tr": "Âyetlerin anlamı tamamen değişir ve söyledikleri şeyin tam tersine döner",
+            "de": "Die Bedeutung der Verse dreht sich komplett um und sagt dann das Gegenteil"
+          }
+        },
+        {
+          "text": {
+            "tr": "Bunu yapmak yasaktır, çünkü bu âyetler sadece geçmişin tarihini anlatır",
+            "de": "Das ist verboten, denn diese Verse erzählen nur Geschichte aus der Vergangenheit"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kutub: Bu ümmet bu uyarılara her zaman muhtaçtır. Nimetleri hatırla, ahdi tut, hakkı satma, hakkı karıştırma, söylediğini yaşa.",
+        "de": "Qutb: Diese Ummah braucht diese Warnungen zu jeder Zeit. Gaben erinnern, Bund halten, Wahrheit nicht verkaufen, nicht vermischen, leben, was man sagt."
+      }
+    }
+  ]
+}
