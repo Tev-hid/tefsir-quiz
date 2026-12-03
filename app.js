@@ -21,15 +21,16 @@ const state = { user: null, nick: "", isAdmin: false, catalog: null, view: "home
 
 /* ---------- Hilfsfunktionen ---------- */
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-// Text, der entweder ein String oder {tr, de} ist -> HTML mit türkischer Zeile und deutscher Zeile darunter
+// Hauptsprache des gerade geladenen Quiz: "tr" (Standard) oder "de" (per "primary": "de" in der Quiz-Datei)
+let PRIMARY = "tr";
+// Text, der entweder ein String oder {tr, de} ist -> HTML mit Hauptsprache oben und der anderen Sprache klein und grau darunter
 function tx(v) {
   if (v == null) return "";
   if (typeof v === "string") return esc(v);
-  const tr = v.tr ? esc(v.tr) : "";
-  const de = v.de ? `<span class="de">${esc(v.de)}</span>` : "";
-  return tr + de;
+  const [a, b] = PRIMARY === "de" ? [v.de, v.tr] : [v.tr, v.de];
+  return (a ? esc(a) : "") + (b ? `<span class="de">${esc(b)}</span>` : "");
 }
-const plain = (v) => (typeof v === "string" ? v : v?.tr || v?.de || "");
+const plain = (v) => (typeof v === "string" ? v : (PRIMARY === "de" ? v?.de || v?.tr : v?.tr || v?.de) || "");
 const shuffle = (a) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 function toast(msg, ms = 2600) {
   const t = document.getElementById("toast");
@@ -73,7 +74,9 @@ async function loadCatalog() {
 }
 async function loadQuiz(meta) {
   const res = await fetch(`quizzes/${meta.file}?v=${Date.now()}`);
-  return res.json();
+  const quiz = await res.json();
+  PRIMARY = quiz.primary === "de" ? "de" : "tr";
+  return quiz;
 }
 async function quizOpenMap() {
   const snap = await getDocs(collection(db, "quizState"));
@@ -88,6 +91,7 @@ function setActiveNav(view) {
 }
 function go(view, arg) {
   state.view = view;
+  PRIMARY = "tr";
   setActiveNav(view === "live" || view === "beamer" ? "admin" : view);
   window.scrollTo(0, 0);
   if (view !== "beamer") document.body.classList.remove("beamer-mode");
