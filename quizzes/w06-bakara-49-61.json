@@ -1,0 +1,752 @@
+{
+  "id": "w06-bakara-49-61",
+  "week": "Woche 6",
+  "ayat": "Bakara 49–61",
+  "title": {
+    "tr": "Nimetler ve cevaplar",
+    "de": "Die Gaben – und die Antworten"
+  },
+  "primary": "de",
+  "questions": [
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Allah kurtuluşu anmadan önce “Bunda büyük bir imtihan vardı” buyuruyor. Seyyid Kutub’a göre bundan ne öğrenmeliyiz?",
+        "de": "Bevor Allah die Rettung erwähnt, sagt Er: „Darin war eine gewaltige Prüfung.“ Was soll man laut Sayyid Qutb daraus lernen?"
+      },
+      "meal": {
+        "tr": "“…Oğullarınızı boğazlıyor, kadınlarınızı sağ bırakıyorlardı. Bunda Rabbinizden büyük bir imtihan vardı.” (49)",
+        "de": "„… Sie schlachteten eure Söhne und ließen eure Frauen am Leben. Darin war eine gewaltige Prüfung von eurem Herrn.“ (49)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Zor zamanlar insanı olgunlaştırır; bunu anlayan sabır, tecrübe ve umut kazanır",
+            "de": "Schwere Zeiten machen reif – wer das versteht, gewinnt Geduld, Erfahrung und Hoffnung"
+          }
+        },
+        {
+          "text": {
+            "tr": "Her acı mutlaka bir günahın cezasıdır; acı çeken kişi önce kendi suçunu aramalıdır",
+            "de": "Jedes Leid ist immer eine Strafe für eine Sünde – wer leidet, soll zuerst seine eigene Schuld suchen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Acının bir anlamı yoktur; insan onu sadece sessizce ve sabırla bitene kadar beklemelidir",
+            "de": "Leid hat keinen Sinn – man muss es nur still aushalten und warten, bis es endlich vorbei ist"
+          }
+        },
+        {
+          "text": {
+            "tr": "Sadece peygamberler imtihan edilir; sıradan insanların başına gelenler sadece tesadüftür",
+            "de": "Nur Propheten werden geprüft – was normalen Menschen passiert, ist einfach nur reiner Zufall"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kutub: Zorluk, insanın olgunlaşması için bir imtihandır. Bunu anlayan için acı boşa değildir: Dünyada tecrübe, sabır ve güç; âhirette Allah’tan ecir ve O’nun rahmetine umut.",
+        "de": "Qutb: Schwere Zeiten sind eine Prüfung, damit der Mensch reif wird. Für den, der das versteht, ist Leid nicht umsonst: in dieser Welt Erfahrung, Geduld und Kraft – für das Jenseits Lohn bei Allah und Hoffnung auf Seine Barmherzigkeit."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Kur’an denizin yarılmasını burada kısaca anlatıp “gözlerinizin önünde” diyor. Kutub’a göre neden?",
+        "de": "Der Koran erwähnt die Teilung des Meeres hier nur kurz und sagt: „während ihr zuschautet“. Warum, laut Qutb?"
+      },
+      "meal": {
+        "tr": "“Hani sizin için denizi yarmış, sizi kurtarmış ve gözlerinizin önünde Firavun ailesini boğmuştuk.” (50)",
+        "de": "„Und als Wir für euch das Meer teilten, euch retteten und die Leute Pharaos ertrinken ließen, während ihr zuschautet.“ (50)"
+      },
+      "image": "img/meer.svg",
+      "imageAlt": {
+        "tr": "Yarılmış deniz: iki su duvarı, arasında kuru bir yol",
+        "de": "Das geteilte Meer: zwei Wasserwände, dazwischen ein trockener Weg"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Kıssa zaten biliniyordu; Kur’an bir tablo çiziyor, dinleyen sanki oradaymış gibi olsun",
+            "de": "Die Geschichte war schon bekannt – der Koran malt ein Bild, als wären die Zuhörer dabei"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü bu olay o kadar önemsizdi ki Kur’an onu ayrıntılı anlatmaya hiç gerek görmedi",
+            "de": "Weil dieses Ereignis so unwichtig war, dass der Koran es gar nicht genauer erzählen wollte"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü Medine’deki dinleyiciler olayı bizzat yaşamıştı ve hepsi Mısır’dan gelmişti",
+            "de": "Weil die Zuhörer in Medina alles selbst erlebt hatten und alle aus Ägypten gekommen waren"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü Kur’an bu olayın gerçekten olduğundan emin değildi ve sadece bir benzetme yaptı",
+            "de": "Weil der Koran nicht sicher war, ob es wirklich passiert ist, und nur einen Vergleich machte"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kıssa daha önce inen Mekkî surelerde (ör. Şuarâ 26:63–66) anlatılmıştı. Burada sadece hatırlatılıyor; ama canlı bir tablo ile: Dinleyen, sanki orada imiş gibi görür.",
+        "de": "Die Geschichte stand schon in mekkanischen Suren (z. B. asch-Schuʿarâʾ 26:63–66). Hier wird nur daran erinnert – aber als lebendiges Bild: Der Zuhörer sieht es, als wäre er dabei gewesen."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Buzağıya tapmalarını Kutub’a göre bu kadar ağır yapan neydi?",
+        "de": "Was machte die Anbetung des Kalbs laut Qutb so besonders schlimm?"
+      },
+      "meal": {
+        "tr": "“Hani Musa ile kırk gece için sözleşmiştik. Sonra onun ardından buzağıyı ilah edindiniz; siz zalimlerdiniz.” (51)",
+        "de": "„Und als Wir Uns mit Mûsâ für vierzig Nächte verabredeten. Dann nahmt ihr euch nach ihm das Kalb – und ihr wart Ungerechte.“ (51)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Kurtarıcıları Musa ayrılır ayrılmaz, kendilerine zulmedenlerin putuna taptılar",
+            "de": "Kaum war ihr Retter Mûsâ weg, beteten sie den Götzen genau ihrer früheren Unterdrücker an"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hz. Hârûn onlara buzağıya tapmaya izin vermişti; bu yüzden suç tamamen onun üzerindeydi",
+            "de": "Der Prophet Hârûn hatte ihnen die Anbetung erlaubt – darum lag die ganze Schuld allein bei ihm"
+          }
+        },
+        {
+          "text": {
+            "tr": "Buzağıyı gizlice, gece vakti ve kimseye haber vermeden yapıp tapmaya başlamışlardı",
+            "de": "Sie hatten das Kalb ganz heimlich in der Nacht gemacht und niemandem etwas davon gesagt"
+          }
+        },
+        {
+          "text": {
+            "tr": "Buzağı için Hz. Musa’nın evinden ve ailesinden altın çalmışlar, sonra onu eritmişlerdi",
+            "de": "Sie hatten für das Kalb Gold aus dem Haus und von der Familie des Mûsâ gestohlen"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Musa Tur’da 40 gece kalırken (7:142) buzağıyı ilah edindiler. Hârûn onları uyarmıştı (Tâhâ 20:90). Kutub: Kurtarıcılarının yokluğunda zalimlerinin putuna tapmaktan daha büyük zulüm olur mu?",
+        "de": "Während Mûsâ 40 Nächte am Berg war (7:142), nahmen sie das Kalb. Hârûn hatte sie gewarnt (Ṭâ-Hâ 20:90). Qutb: Gibt es größeres Unrecht, als kaum ist der Retter weg, den Götzen der Unterdrücker anzubeten?"
+      }
+    },
+    {
+      "type": "tf",
+      "q": {
+        "tr": "Buzağıya taptıktan sonra Allah onları bir daha affetmedi.",
+        "de": "Nach der Anbetung des Kalbs hat Allah ihnen nicht mehr vergeben."
+      },
+      "meal": {
+        "tr": "“Sonra bunun ardından, şükredesiniz diye sizi affettik.” (52)",
+        "de": "„Dann verziehen Wir euch auch danach, auf dass ihr dankbar sein möget.“ (52)"
+      },
+      "answer": false,
+      "explain": {
+        "tr": "Yanlış. “Sonra şükredesiniz diye sizi affettik” (52) ve “Allah da tövbenizi kabul etti” (54). Her nankörlükten sonra yine Allah’ın affı ve rahmeti geliyor.",
+        "de": "Falsch. „Dann verziehen Wir euch, auf dass ihr dankbar seid“ (52) und „Da nahm Er eure Reue an“ (54). Nach jedem Undank kommt wieder Allahs Vergebung und Barmherzigkeit."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Hz. Musa’ya Kitap ile birlikte “Furkan” verildi. Furkan ne demektir?",
+        "de": "Mûsâ bekam die Schrift und den „Furqân“. Was bedeutet Furqân?"
+      },
+      "meal": {
+        "tr": "“Hani doğru yolu bulasınız diye Musa’ya Kitab’ı ve hakkı batıldan ayıran Furkan’ı vermiştik.” (53)",
+        "de": "„Und als Wir Mûsâ die Schrift und die Unterscheidung (Furqân) gaben, auf dass ihr rechtgeleitet werdet.“ (53)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Hakkı batıldan ayıran şey; çoğu âlime göre bu Tevrat’ın kendisidir",
+            "de": "Das, was Wahr und Falsch trennt – nach den meisten Gelehrten die Tora selbst"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hz. Musa’nın asası; onunla denize ve taşa vurup mucizeler gösterdi",
+            "de": "Der Stab von Mûsâ, mit dem er aufs Meer und auf den Felsen schlug"
+          }
+        },
+        {
+          "text": {
+            "tr": "İsrailoğulları’nın on iki kabilesine verilen on iki ayrı kanun kitabı",
+            "de": "Zwölf verschiedene Gesetzbücher für die zwölf Stämme der Kinder Israels"
+          }
+        },
+        {
+          "text": {
+            "tr": "Kudüs’teki mabedin adı; orada Tevrat okunur ve kurbanlar kesilirdi",
+            "de": "Der Name des Tempels in Jerusalem, wo die Tora gelesen wurde"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Furkan: hakkı batıldan, doğruyu yanlıştan ayıran. Bazıları mucizeler veya denizin yarılması dedi. Kur’an da Furkan’dır (25:1); Musa ve Hârûn’a da verildi (21:48).",
+        "de": "Furqân heißt „Unterscheidung“: das, was Wahr und Falsch trennt. Manche sagen: die Wunder oder die Teilung des Meeres. Auch der Koran heißt al-Furqân (25:1); vgl. 21:48."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "54. âyette “nefislerinizi öldürün” deniyor. Rivayetler bunu nasıl açıklar?",
+        "de": "In Vers 54 heißt es: „Tötet euch selbst.“ Wie erklären die Überlieferungen das?"
+      },
+      "meal": {
+        "tr": "“…Yaratıcınıza tövbe edin ve nefislerinizi öldürün. Bu, yaratıcınız katında sizin için daha hayırlıdır…” (54)",
+        "de": "„… So bereut vor eurem Schöpfer und tötet euch selbst; das ist besser für euch bei eurem Schöpfer …“ (54)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "İtaatli kalanlar, buzağıya tapan kardeşlerini öldürecekti",
+            "de": "Die Gehorsamen sollten die töten, die das Kalb angebetet hatten"
+          }
+        },
+        {
+          "text": {
+            "tr": "Herkes kendi canına kıyacaktı; ancak böyle tövbeleri kabul edilecekti",
+            "de": "Jeder sollte sich selbst das Leben nehmen – nur so wurde ihre Reue angenommen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Firavun’un ordusuna karşı savaşa çıkıp orada şehit düşmeleri gerekiyordu",
+            "de": "Sie sollten gegen Pharaos Heer in den Kampf ziehen und dort fallen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Kırk gün boyunca hiçbir şey yemeden ve konuşmadan oruç tutacaklardı",
+            "de": "Sie sollten vierzig Tage lang fasten, ohne zu essen und ohne zu reden"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kutub: Gerçekten ağır bir kefaret. Ama her kötülüğe dalan kararmış kalpler, ancak böyle sert bir arınma ile düzelebilirdi. Sonra Allah tövbelerini kabul etti.",
+        "de": "Qutb: Eine wirklich schwere Sühne. Aber verdunkelte Herzen, die vor keiner Sünde zurückschreckten, brauchten eine harte Reinigung. Danach nahm Allah ihre Reue an."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "“Allah’ı açıkça görmedikçe sana inanmayacağız.” Kutub’a göre bu istekte hangi düşünce yatıyordu?",
+        "de": "„Wir glauben dir nicht, bis wir Allah offen sehen.“ Welche Denkweise steckte laut Qutb hinter dieser Forderung?"
+      },
+      "meal": {
+        "tr": "“Hani ‘Ey Musa! Allah’ı açıkça görmedikçe sana asla inanmayacağız’ demiştiniz de bakıp dururken sizi yıldırım çarpmıştı.” (55)",
+        "de": "„Und als ihr sagtet: ‚O Mûsâ, wir werden dir nicht glauben, bis wir Allah offen sehen.‘ Da traf euch der Blitzschlag, während ihr zuschautet.“ (55)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Sadece duyularıyla algılayabildikleri şeylere inanıyorlardı",
+            "de": "Sie glaubten nur, was sie mit den Sinnen wahrnehmen konnten"
+          }
+        },
+        {
+          "text": {
+            "tr": "Allah’ı çok sevdikleri için O’nu bir an önce görmek istiyorlardı",
+            "de": "Sie liebten Allah so sehr, dass sie Ihn sofort sehen wollten"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hz. Musa’nın aslında Allah ile hiç konuşmadığını biliyorlardı",
+            "de": "Sie wussten, dass Mûsâ in Wahrheit nie mit Allah gesprochen hatte"
+          }
+        },
+        {
+          "text": {
+            "tr": "Yetmiş kişi Tevrat’ı okumuş ama içindeki dili hiç anlamamıştı",
+            "de": "Die siebzig Männer hatten die Tora gelesen, aber die Sprache nicht verstanden"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Bunu söyleyenler Musa’nın seçtiği yetmiş kişiydi (7:155; bkz. 4:153). Yıldırım çarptı, sonra Allah onları diriltti – “şükredesiniz diye” (56).",
+        "de": "Es waren die siebzig Männer, die Mûsâ ausgewählt hatte (7:155; vgl. 4:153). Da traf sie der Blitz, dann erweckte Allah sie wieder – „damit ihr dankbar seid“ (56)."
+      }
+    },
+    {
+      "type": "match",
+      "time": 45,
+      "q": {
+        "tr": "Kutub: Uzun süreli zulüm insanda bir köle ruhu bırakır. Eşleştir!",
+        "de": "Qutb: Lange Unterdrückung pflanzt den Geist eines Sklaven ein. Ordne zu!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "tr": "Kırbaç altında",
+            "de": "Unter der Peitsche"
+          },
+          "right": {
+            "tr": "itaat eder",
+            "de": "gehorcht er"
+          }
+        },
+        {
+          "left": {
+            "tr": "Kırbaç kalkınca",
+            "de": "Ist die Peitsche weg"
+          },
+          "right": {
+            "tr": "isyan eder",
+            "de": "rebelliert er"
+          }
+        },
+        {
+          "left": {
+            "tr": "Biraz güç eline geçince",
+            "de": "Bekommt er ein bisschen Macht"
+          },
+          "right": {
+            "tr": "şımarır, azgınlaşır",
+            "de": "wird er übermütig"
+          }
+        }
+      ],
+      "explain": {
+        "tr": "Kutub: Uzun süreli zorbalık kadar insanı bozan bir şey yoktur. Bu sadece onlar için değil, uzun süre ezilen her insan ve her toplum için geçerlidir.",
+        "de": "Qutb: Nichts zerstört den Menschen so sehr wie lange Tyrannei. Das gilt nicht nur für sie, sondern für jeden Menschen und jedes Volk, das lange unterdrückt wurde."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Bir adam özgür bir ülkede yaşıyor; ama “Âlem ne der?” korkusuyla hep başkalarının istediğini yapıyor. Dersimize göre bu adam nedir?",
+        "de": "Ein Mann lebt in einem freien Land, tut aber aus Angst vor dem Gerede der Leute immer, was andere wollen. Was ist er nach unserer Stunde?"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Dışarıdan özgür, ama içeride hâlâ bir köle: Özgürlük kalpte başlar",
+            "de": "Äußerlich frei, aber innerlich noch Sklave – Freiheit beginnt im Herzen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Tamamen özgürdür, çünkü yaşadığı ülkede hiçbir zalim kral yoktur",
+            "de": "Völlig frei – denn in seinem Land herrscht kein grausamer König"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çok akıllıdır, çünkü insanlarla hiçbir zaman ters düşmemeye bakıyor",
+            "de": "Sehr klug – denn er achtet darauf, nie mit Leuten aneinanderzugeraten"
+          }
+        },
+        {
+          "text": {
+            "tr": "Sadece utangaçtır; bunun dinle ve imanla hiçbir ilgisi bulunmaz",
+            "de": "Einfach nur schüchtern – das hat mit Glauben gar nichts zu tun"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Mısır’dan çıkmak yetmedi; köle ruhu kalplerinde kaldı. Bizim de sorumuz: Korkumun, alışkanlığımın, insanların düşüncesinin kölesi miyim?",
+        "de": "Der Auszug aus Ägypten allein reichte nicht – der Sklavengeist blieb im Herzen. Unsere Frage: Bin ich Sklave meiner Angst, meiner Gewohnheit, der Meinung der Leute?"
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Çölde Allah onlara “kudret helvası ile bıldırcın” (menn ve selvâ) indirdi. Bunlar neydi?",
+        "de": "In der Wüste sandte Allah ihnen „Manna und Wachteln“. Was war das?"
+      },
+      "meal": {
+        "tr": "“Bulutu üzerinize gölge yaptık, size kudret helvası ile bıldırcın indirdik…” (57)",
+        "de": "„Und Wir ließen die Wolken euch beschatten und sandten Manna und Wachteln auf euch herab …“ (57)"
+      },
+      "image": "img/wolke-manna.svg",
+      "imageAlt": {
+        "tr": "Çöl güneşine karşı bir bulut, altında beyaz taneler",
+        "de": "Eine Wolke schützt vor der Wüstensonne, darunter fällt Manna"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Ağaçlarda bulunan bal gibi tatlı bir yiyecek ve kolayca yakalanan küçük kuşlar",
+            "de": "Eine süße Speise, die man wie Tau auf Bäumen fand, und kleine, leicht zu fangende Vögel"
+          }
+        },
+        {
+          "text": {
+            "tr": "Mısır’dan yanlarına aldıkları buğday ekmeği ve kurutulmuş balık stokları",
+            "de": "Weizenbrot und getrockneter Fisch, die sie als Vorrat aus Ägypten mitgebracht hatten"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çölde kendi elleriyle ektikleri hurma ağaçlarının meyveleri ve sütleri",
+            "de": "Datteln von Palmen, die sie in der Wüste mit eigenen Händen gepflanzt hatten"
+          }
+        },
+        {
+          "text": {
+            "tr": "Komşu kavimlerle yaptıkları ticaretten satın aldıkları et ve yiyecekler",
+            "de": "Fleisch und Essen, das sie durch Handel bei Nachbarvölkern eingekauft hatten"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Menn: sabahları ağaçlarda ve taşlarda bulunan bal gibi tatlı bir yiyecek. Selvâ: bıldırcın. Üstelik yakıcı çölde bulutlar onlara gölge oldu. Hepsi zahmetsiz bir rızıktı.",
+        "de": "Manna: eine süße Speise, die man morgens auf Bäumen und Steinen fand. Wachteln: kleine Vögel. Dazu Wolken als Schatten in der glühenden Wüste – alles ohne Mühe."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "57. âyet şöyle biter: “Onlar Bize değil, kendilerine zulmediyorlardı.” Bu ne demektir?",
+        "de": "Vers 57 endet: „Nicht Uns haben sie Unrecht getan, sondern sich selbst.“ Was bedeutet das?"
+      },
+      "meal": {
+        "tr": "“…Size verdiğimiz rızıkların temiz olanlarından yiyin. Onlar Bize değil, kendilerine zulmediyorlardı.” (57)",
+        "de": "„… Esst von den guten Dingen, mit denen Wir euch versorgt haben. Nicht Uns haben sie Unrecht getan, sondern sich selbst.“ (57)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Allah’ın bizim şükrümüze ihtiyacı yoktur; nankörlük sadece nankörün kendisine zarar verir",
+            "de": "Allah braucht unseren Dank nicht – Undank schadet nur dem, der undankbar ist"
+          }
+        },
+        {
+          "text": {
+            "tr": "Allah onlara kızmadı, çünkü nankörlük küçük bir hata sayılır ve hiç önemli değildir",
+            "de": "Allah war ihnen nicht böse, denn Undank ist nur ein kleiner, unwichtiger Fehler"
+          }
+        },
+        {
+          "text": {
+            "tr": "Onlar sadece birbirlerine haksızlık ettiler; Allah’a karşı hiçbir kusurları olmadı",
+            "de": "Sie haben nur einander Unrecht getan – gegenüber Allah hatten sie keine Schuld"
+          }
+        },
+        {
+          "text": {
+            "tr": "Yiyecekleri çok yedikleri için hastalandılar; âyet sadece sağlığı anlatıyor",
+            "de": "Sie aßen zu viel und wurden krank – der Vers spricht nur über Gesundheit"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Şükür de nankörlük de insanın kendisine döner. Kendimize soralım: Hangi nimeti her gün zahmetsizce alıp hiç şükretmiyorum?",
+        "de": "Dank und Undank fallen auf den Menschen selbst zurück. Unsere Frage: Welche Gabe bekomme ich jeden Tag ohne Mühe – und danke nie dafür?"
+      }
+    },
+    {
+      "type": "order",
+      "time": 60,
+      "q": {
+        "tr": "Kutsal şehir: Olayları sıraya diz!",
+        "de": "Die heilige Stadt: Bring die Ereignisse in die richtige Reihenfolge!"
+      },
+      "items": [
+        {
+          "tr": "Allah: “Kutsal topraklara girin” (5:21)",
+          "de": "Allah: „Zieht in das heilige Land“ (5:21)"
+        },
+        {
+          "tr": "Onlar: “Sen ve Rabbin gidin, savaşın!” (5:24)",
+          "de": "Sie: „Geh du und dein Herr und kämpft!“ (5:24)"
+        },
+        {
+          "tr": "Kırk yıl çölde dolaştılar (5:26)",
+          "de": "Vierzig Jahre irrten sie in der Wüste (5:26)"
+        },
+        {
+          "tr": "Yeni nesil Yuşa bin Nun ile şehre girdi",
+          "de": "Die neue Generation zog mit Yûschaʿ ibn Nûn ein"
+        },
+        {
+          "tr": "Söyleneni başka bir sözle değiştirdiler (59)",
+          "de": "Sie vertauschten das Wort mit einem anderen (59)"
+        }
+      ],
+      "explain": {
+        "tr": "Kutub: Bu olay Musa’dan sonra oldu; Kur’an kavmin tarihini bir bütün olarak görür. Şehre secde ederek ve “Hıtta” diyerek girmeleri gerekirken sözü değiştirdiler.",
+        "de": "Qutb: Das geschah erst nach Mûsâ – der Koran sieht die Geschichte des Volkes als Ganzes. Statt sich niederzuwerfen und „Ḥiṭṭa“ zu sagen, verdrehten sie das Wort."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Şehre girerken “Hıtta” demeleri emredildi. Bu ne demek ve onlar ne yaptı?",
+        "de": "Beim Einzug sollten sie „Ḥiṭṭa“ sagen. Was heißt das – und was machten sie daraus?"
+      },
+      "meal": {
+        "tr": "“…Kapısından secde ederek girin ve ‘Hıtta (bizi bağışla)’ deyin ki hatalarınızı bağışlayalım…” (58)",
+        "de": "„… Geht durch das Tor, euch niederwerfend, und sagt: ‚Vergebung (Ḥiṭṭa)!‘ – dann vergeben Wir euch eure Verfehlungen …“ (58)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "“Bizi bağışla!” demek; onlar bunu yemekle ilgili alaycı bir söze çevirdiler",
+            "de": "„Vergib uns!“ – sie machten daraus ein Spottwort, das mit Essen zu tun hat"
+          }
+        },
+        {
+          "text": {
+            "tr": "“Selam size!” demek; onlar bunu söylemeyi tamamen unutup sessizce girdiler",
+            "de": "„Friede sei mit euch!“ – sie vergaßen es ganz und gingen still hinein"
+          }
+        },
+        {
+          "text": {
+            "tr": "“Allah büyüktür!” demek; onlar bunu yüksek sesle ve üç kere tekrarladılar",
+            "de": "„Allah ist groß!“ – sie riefen es laut und wiederholten es dreimal"
+          }
+        },
+        {
+          "text": {
+            "tr": "“Burası bizim!” demek; onlar bunu şehrin halkına karşı bir savaş çığlığı yaptılar",
+            "de": "„Das gehört uns!“ – sie machten daraus einen Kampfruf gegen die Bewohner"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Buhârî’deki hadise göre secde edecekleri yerde kalçaları üzerinde sürünerek girdiler ve “Habbetün fî şa‘ra” (kılın içinde bir tane) dediler. Hem iş hem söz alaya çevrildi.",
+        "de": "Laut Hadith bei Bukhârî rutschten sie auf dem Hinterteil hinein, statt sich niederzuwerfen, und sagten „Ḥabbatun fî schaʿra“ (ein Korn in einem Haar). Tat und Wort wurden verspottet."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Musa asasını taşa vurunca on iki pınar fışkırdı. Neden tam on iki?",
+        "de": "Als Mûsâ auf den Felsen schlug, brachen zwölf Quellen hervor. Warum genau zwölf?"
+      },
+      "meal": {
+        "tr": "“…‘Asanla taşa vur’ demiştik. Ondan on iki pınar fışkırdı; her kabile içeceği yeri bildi…” (60)",
+        "de": "„… ‚Schlag mit deinem Stab auf den Felsen!‘ Da brachen zwölf Quellen aus ihm hervor; jeder Stamm wusste, wo er trinken sollte …“ (60)"
+      },
+      "image": "img/felsen-quellen.svg",
+      "imageAlt": {
+        "tr": "On iki pınarın fışkırdığı bir kaya",
+        "de": "Ein Felsen, aus dem zwölf Quellen sprudeln"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Her kabileye bir pınar: On iki kabile, Hz. Yakub’un on iki oğluna dayanır",
+            "de": "Für jeden Stamm eine – die zwölf Stämme gehen auf die zwölf Söhne von Yaʿqûb zurück"
+          }
+        },
+        {
+          "text": {
+            "tr": "Yılın on iki ayı için: Her ay başka bir pınardan su içmeleri gerekiyordu",
+            "de": "Für die zwölf Monate – jeden Monat sollten sie aus einer anderen Quelle trinken"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü Musa taşa tam on iki kere vurdu; her vuruşta yeni bir pınar çıktı",
+            "de": "Weil Mûsâ genau zwölfmal zuschlug – bei jedem Schlag kam eine neue Quelle"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü yolda karşılaştıkları on iki düşman kavme karşı bir işaret olacaktı",
+            "de": "Weil es ein Zeichen gegen zwölf feindliche Völker auf dem Weg sein sollte"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "“Her kabile içeceği yeri bildi.” Ve nimetle birlikte bir görev: “Yiyin, için ve yeryüzünde bozgunculuk yapmayın.” Her nimet bir görevle gelir. (bkz. 7:160)",
+        "de": "„Jeder Stamm wusste, wo er trinken sollte.“ Und mit der Gabe ein Auftrag: „Esst und trinkt … und richtet kein Unheil an.“ Jede Gabe kommt mit einem Auftrag. (vgl. 7:160)"
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Kudret helvası ve bıldırcın varken mercimek, sarımsak ve soğan istediler. Kutub’a göre asıl sorun neydi?",
+        "de": "Sie hatten Manna und Wachteln – und wollten Linsen, Knoblauch und Zwiebeln. Was war laut Qutb das eigentliche Problem?"
+      },
+      "meal": {
+        "tr": "“…Musa: ‘Daha iyiyi daha kötüyle mi değiştirmek istiyorsunuz? Bir şehre inin, istedikleriniz orada var’ dedi…” (61)",
+        "de": "„… Er sagte: ‚Wollt ihr das Bessere gegen das Geringere tauschen? Geht hinab in eine Stadt, dort habt ihr, was ihr verlangt.‘ …“ (61)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Özgürlüğün bedelini ödemek istemediler ve köleliğin rahat hayatını özlediler",
+            "de": "Sie wollten den Preis der Freiheit nicht zahlen – und sehnten sich nach der Knechtschaft"
+          }
+        },
+        {
+          "text": {
+            "tr": "Kudret helvası sağlıksızdı; doktorları onlara acilen sebze yemelerini tavsiye etmişti",
+            "de": "Das Manna war ungesund – ihre Ärzte hatten ihnen dringend geraten, mehr Gemüse zu essen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çölde yemek pişirecek ateşleri yoktu; bu yüzden pişmiş Mısır yemeklerini istediler",
+            "de": "In der Wüste hatten sie kein Feuer zum Kochen – darum wollten sie gekochtes ägyptisches Essen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Musa onlara her gün sadece çok küçük porsiyonlar veriyordu ve herkes aç kalıyordu",
+            "de": "Mûsâ gab ihnen jeden Tag nur winzige Portionen, und alle mussten deshalb hungern"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kutub: Özgürlüğün bir bedeli, onurun yükümlülükleri vardır. “İnin bir şehre” sözünü şöyle anlar: Alıştığınız basit, alçak hayata dönün ve yüce görevi bırakın. Bir azarlama.",
+        "de": "Qutb: Freiheit hat einen Preis, Würde hat Pflichten. „Geht hinab in eine Stadt“ versteht er so: Geht zurück in euer altes, niedriges Leben und lasst den großen Auftrag liegen – ein Tadel."
+      }
+    },
+    {
+      "type": "tf",
+      "q": {
+        "tr": "61. âyetin sonundaki zillet ve gazap, soğan ve mercimek istedikleri anda hemen üzerlerine geldi.",
+        "de": "Die Erniedrigung und der Zorn am Ende von Vers 61 kamen sofort, als sie Zwiebeln und Linsen verlangten."
+      },
+      "meal": {
+        "tr": "“…Üzerlerine aşağılık ve yoksulluk damgası vuruldu, Allah’ın gazabına uğradılar. Bu, Allah’ın âyetlerini inkâr etmeleri ve peygamberleri haksız yere öldürmeleri yüzündendi…” (61)",
+        "de": "„… Erniedrigung und Elend kamen über sie, und sie zogen sich Allahs Zorn zu – weil sie Allahs Zeichen verleugneten und die Propheten ohne Recht töteten …“ (61)"
+      },
+      "answer": false,
+      "explain": {
+        "tr": "Yanlış. Kutub: Bu, Musa’dan birkaç nesil sonra oldu; Allah’ın âyetlerini inkâr etmeleri ve peygamberleri haksız yere öldürmeleri yüzünden. Burada sadece hatırlatılıyor.",
+        "de": "Falsch. Qutb: Das geschah erst Generationen nach Mûsâ – weil sie Allahs Zeichen leugneten und Propheten ohne Recht töteten. Hier wird es nur vorweg erwähnt."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Düşünce oyunu “Altın kafes”: A hayatı rahat ama başkası ne inanacağına karar veriyor; B hayatı özgür ve görevli ama yorucu. Oyunun asıl dersi neydi?",
+        "de": "Gedankenspiel „Der goldene Käfig“: Leben A ist bequem, aber ein anderer bestimmt deinen Glauben. Leben B ist frei mit Auftrag, aber anstrengend. Was war die eigentliche Lehre?"
+      },
+      "image": "img/kaefig.svg",
+      "imageAlt": {
+        "tr": "İçinde dolu bir tabak olan açık altın bir kafes",
+        "de": "Ein offener goldener Käfig mit einem vollen Teller darin"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Herkes hemen B der; ama günlük hayatta rahatlık için çoğu zaman yine A’yı seçiyoruz",
+            "de": "Jeder sagt sofort B – aber im Alltag wählen wir aus Bequemlichkeit oft doch A"
+          }
+        },
+        {
+          "text": {
+            "tr": "A hayatı aslında daha iyidir, çünkü insanın hiçbir sorumluluk taşımaması gerekir",
+            "de": "Leben A ist eigentlich besser, weil der Mensch keine Verantwortung tragen sollte"
+          }
+        },
+        {
+          "text": {
+            "tr": "İkisi de aynıdır; çünkü önemli olan sadece iyi yemek ve güvenli bir evdir",
+            "de": "Beide sind gleich – denn wichtig ist nur gutes Essen und eine sichere Wohnung"
+          }
+        },
+        {
+          "text": {
+            "tr": "B hayatını sadece peygamberler seçebilir; sıradan insanlar için A yeterlidir",
+            "de": "Leben B können nur Propheten wählen – für normale Menschen genügt Leben A"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "İsrailoğulları B’yi seçmişti (Mısır’dan çıkış), ama çölde A’yı özlediler: köleliğin soğanını. Musa’nın sorusu bize de: “Daha iyiyi daha kötüyle mi değiştirmek istiyorsunuz?”",
+        "de": "Die Kinder Israels hatten B gewählt (Auszug), aber in der Wüste sehnten sie sich nach A: den Zwiebeln der Knechtschaft. Mûsâs Frage gilt auch uns: „Wollt ihr das Bessere gegen das Geringere tauschen?“"
+      }
+    },
+    {
+      "type": "bucket",
+      "time": 75,
+      "q": {
+        "tr": "49–61. âyetler: Allah’ın nimeti mi, onların cevabı mı? Kartları ayır!",
+        "de": "Verse 49–61: Allahs Gabe – oder ihre Antwort? Sortiere die Karten!"
+      },
+      "buckets": [
+        {
+          "label": {
+            "tr": "🎁 Allah’ın nimeti",
+            "de": "Allahs Gabe"
+          },
+          "icon": "🎁"
+        },
+        {
+          "label": {
+            "tr": "💔 Onların cevabı",
+            "de": "Ihre Antwort"
+          },
+          "icon": "💔"
+        }
+      ],
+      "items": [
+        {
+          "text": {
+            "tr": "Firavun’dan kurtuluş",
+            "de": "Rettung vor Pharao"
+          },
+          "bucket": 0
+        },
+        {
+          "text": {
+            "tr": "Bulut, kudret helvası, bıldırcın",
+            "de": "Wolke, Manna, Wachteln"
+          },
+          "bucket": 0
+        },
+        {
+          "text": {
+            "tr": "On iki pınar",
+            "de": "Zwölf Quellen"
+          },
+          "bucket": 0
+        },
+        {
+          "text": {
+            "tr": "Altın buzağı",
+            "de": "Das goldene Kalb"
+          },
+          "bucket": 1
+        },
+        {
+          "text": {
+            "tr": "“Allah’ı açıkça görmek istiyoruz!”",
+            "de": "„Wir wollen Allah offen sehen!“"
+          },
+          "bucket": 1
+        },
+        {
+          "text": {
+            "tr": "“Soğan ve mercimek istiyoruz!”",
+            "de": "„Wir wollen Zwiebeln und Linsen!“"
+          },
+          "bucket": 1
+        }
+      ],
+      "explain": {
+        "tr": "Kutub: Bir sapıklıktan kurtulur kurtulmaz bir başkasına düştüler. Ve yine de: Allah’ın affı ve rahmeti tekrar tekrar geldi. Ayna bize: Ben Allah’ın nimetlerine nasıl cevap veriyorum?",
+        "de": "Qutb: Kaum aus einem Irrweg gerettet, fielen sie in den nächsten. Und trotzdem kam Allahs Vergebung immer wieder. Der Spiegel für uns: Wie antworte ich auf Allahs Gaben?"
+      }
+    }
+  ]
+}
