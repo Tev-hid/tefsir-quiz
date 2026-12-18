@@ -1,0 +1,724 @@
+{
+  "id": "w07-bakara-62-74",
+  "week": "Woche 7",
+  "ayat": "Bakara 62–74",
+  "title": {
+    "tr": "İman, ahit ve sığır kıssası",
+    "de": "Glaube, Bund und die Kuh"
+  },
+  "primary": "de",
+  "questions": [
+    {
+      "type": "mc",
+      "q": {
+        "tr": "62. âyetin asıl mesajı nedir?",
+        "de": "Was ist die Kernaussage von Vers 62?"
+      },
+      "meal": {
+        "tr": "“Şüphesiz iman edenler, Yahudiler, Hristiyanlar ve Sâbiîlerden Allah’a ve âhiret gününe inanıp salih amel işleyenlerin mükâfatları Rableri katındadır…” (62)",
+        "de": "„Gewiss, die Gläubigen, die Juden, die Christen und die Sabier – wer an Allah und den Jüngsten Tag glaubt und Gutes tut, die haben ihren Lohn bei ihrem Herrn …“ (62)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Allah’ın mükâfatı bir gruba değil, iman ve salih amele bağlıdır",
+            "de": "Allahs Lohn hängt nicht an einer Gruppe, sondern an Glauben und guten Taten"
+          }
+        },
+        {
+          "text": {
+            "tr": "Bugün bütün dinler eşittir; Hz. Muhammed’e ﷺ inanmak şart değildir",
+            "de": "Heute sind alle Religionen gleich – an Muhammad ﷺ zu glauben ist nicht nötig"
+          }
+        },
+        {
+          "text": {
+            "tr": "Sadece Müslüman olarak doğan kişi mükâfat alır, diğerleri asla alamaz",
+            "de": "Nur wer als Muslim geboren ist, bekommt Lohn – alle anderen niemals"
+          }
+        },
+        {
+          "text": {
+            "tr": "Yahudi ve Hristiyanlar, Müslümanlardan iki kat fazla mükâfat alırlar",
+            "de": "Juden und Christen bekommen doppelt so viel Lohn wie die Muslime"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Her dönemde “Doğru yolda olan sadece biziz” dediler. Kur’an genel bir kuralla cevap veriyor: Önemli olan soy ya da grup değil, Allah’a ve âhirete iman ve salih amel.",
+        "de": "Zu jeder Zeit sagten sie: „Nur wir sind auf dem richtigen Weg.“ Der Koran antwortet mit einer allgemeinen Regel: Es zählt nicht Herkunft oder Gruppe, sondern Glaube an Allah und den Jüngsten Tag und gute Taten."
+      }
+    },
+    {
+      "type": "tf",
+      "q": {
+        "tr": "62. âyete göre bugün de Hz. Muhammed’e ﷺ inanıp inanmamak fark etmez.",
+        "de": "Nach Vers 62 ist es auch heute egal, ob man an den Propheten Muhammad ﷺ glaubt oder nicht."
+      },
+      "answer": false,
+      "explain": {
+        "tr": "Yanlış. Bu kural her seferinde bir sonraki peygambere kadar geçerliydi. Hz. Muhammed ﷺ ile iman son şeklini aldı; artık ona iman etmek de imanın parçasıdır (Âl-i İmrân 3:85).",
+        "de": "Falsch. Die Regel galt jeweils bis zum nächsten Propheten. Mit Muhammad ﷺ bekam der Glaube seine letzte Form; seitdem gehört der Glaube an ihn dazu (Âl ʿImrân 3:85)."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Biri diyor ki: “Lâ ilâhe illallah dedim, annem babam da Müslüman. Bana bu yeter.” Dersimize göre ne denir?",
+        "de": "Jemand sagt: „Ich habe Lâ ilâhe illallah gesagt, meine Eltern sind Muslime. Das reicht mir.“ Was sagt unsere Stunde dazu?"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Şartlarıyla tevhid ve salih amel gerekir; şartları yerine getirilmeyen söz yetmez",
+            "de": "Es braucht Tevhid mit seinen Bedingungen und gute Taten – das Wort allein reicht nicht"
+          }
+        },
+        {
+          "text": {
+            "tr": "Haklı; bir kere söylenen kelime-i tevhid, ne yaparsa yapsın onu kurtarır",
+            "de": "Er hat recht – das einmal gesagte Glaubensbekenntnis rettet ihn, egal was er tut"
+          }
+        },
+        {
+          "text": {
+            "tr": "Haklı; Müslüman bir aileden gelmek, Allah katında en büyük güvencedir",
+            "de": "Er hat recht – aus einer muslimischen Familie zu kommen, ist die größte Sicherheit"
+          }
+        },
+        {
+          "text": {
+            "tr": "Haksız; çünkü kelime-i tevhidi sadece Arapça bilenler söyleyebilir",
+            "de": "Er hat unrecht – denn nur wer Arabisch kann, darf das Bekenntnis sprechen"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "İsrailoğulları “Biz seçilmiş kavimiz” diyerek rahat ettiler. Biz de “Biz Müslümanız” diyerek rahat edemeyiz: Önemli olan bütün şartlarıyla tevhid ve ona göre yaşamak.",
+        "de": "Die Kinder Israels ruhten sich auf „Wir sind das auserwählte Volk“ aus. Wir können uns nicht auf „Wir sind Muslime“ ausruhen: Es zählt Tevhid mit allen Bedingungen – und danach zu leben."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "63. âyette iki emir var: “Kuvvetle sarılın” ve “İçindekini hatırlayın”. Bunlar ne demek?",
+        "de": "Vers 63 enthält zwei Befehle: „Haltet mit Kraft fest“ und „Gedenkt dessen, was darin ist“. Was bedeuten sie?"
+      },
+      "meal": {
+        "tr": "“Hani sizden kesin söz almış ve Tûr’u üzerinize kaldırmıştık: ‘Size verdiğimize kuvvetle sarılın ve içindekileri hatırlayın ki korunasınız.’” (63)",
+        "de": "„Und als Wir euer Versprechen entgegennahmen und den Berg über euch emporhoben: ‚Haltet mit aller Kraft fest, was Wir euch gegeben haben, und gedenkt dessen, was darin ist …‘“ (63)"
+      },
+      "image": "img/berg.svg",
+      "imageAlt": {
+        "tr": "Bir çatı gibi yerden kaldırılmış bir dağ",
+        "de": "Ein Berg, der wie ein Dach über den Boden gehoben ist"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Ciddiyet ve kararlılıkla sarılmak – ve içindekini bilip ona göre yaşamak",
+            "de": "Mit Ernst und Entschlossenheit festhalten – und kennen und leben, was darin steht"
+          }
+        },
+        {
+          "text": {
+            "tr": "Tevrat’ı elde sıkıca tutmak – ve her gün ezberden yüksek sesle okumak",
+            "de": "Die Tora fest in der Hand halten – und sie jeden Tag laut auswendig aufsagen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Dağın düşmemesi için onu tutmak – ve bu mucizeyi çocuklara anlatmak",
+            "de": "Den Berg festhalten, damit er nicht fällt – und das Wunder den Kindern erzählen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Kavmin birliğine sarılmak – ve atalarının adlarını unutmamak",
+            "de": "An der Einheit des Volkes festhalten – und die Namen der Ahnen nicht vergessen"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kutub: İman yarım iş değildir; kararsızlığı ve umursamazlığı kaldırmaz. Ahit bütün bir hayat tarzıdır: kalpte, günlük hayatta, davranışta. Yoksa iman kısa bir duygudan ibaret kalır.",
+        "de": "Qutb: Glaube ist keine halbe Sache; er verträgt kein Schwanken und keine Gleichgültigkeit. Der Bund ist eine ganze Lebensweise: im Herzen, im Alltag, im Verhalten. Sonst bleibt Glaube nur ein kurzes Gefühl."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Peygamber ﷺ görevi alınca Hz. Hatice’ye “Uyku zamanı geçti” dedi. Bu söz 63. âyetle nasıl bağlantılı?",
+        "de": "Der Prophet ﷺ sagte zu Khadîdscha, als er den Auftrag bekam: „Die Zeit des Schlafens ist vorbei.“ Wie passt das zu Vers 63?"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "İman ciddi bir görevdir: Ona giren, rahat ve sorumsuz bir hayata veda eder",
+            "de": "Glaube ist ein ernster Auftrag – wer ihn annimmt, verlässt das bequeme Leben"
+          }
+        },
+        {
+          "text": {
+            "tr": "Peygamber ﷺ o günden sonra geceleri hiç uyumadığını anlatmak istedi",
+            "de": "Der Prophet ﷺ wollte sagen, dass er ab da nachts gar nicht mehr schlief"
+          }
+        },
+        {
+          "text": {
+            "tr": "Müslümanların sabah namazını kaçırmaması gerektiği kastediliyor",
+            "de": "Gemeint ist nur, dass Muslime das Morgengebet nicht verschlafen sollen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Hz. Hatice’nin artık ticareti bırakması gerektiği söyleniyor",
+            "de": "Gemeint ist, dass Khadîdscha ab jetzt ihren Handel aufgeben sollte"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Allah da ona “Biz sana ağır bir söz yükleyeceğiz” buyurdu (Müzzemmil 73:5). Allah ile ahit, dünyadaki her şeyden daha önemli bir sözleşmedir.",
+        "de": "Allah sagte zu ihm: „Wir werden dir ein schweres Wort auferlegen“ (al-Muzzammil 73:5). Der Bund mit Allah ist wichtiger als alles andere auf der Welt."
+      }
+    },
+    {
+      "type": "order",
+      "time": 60,
+      "q": {
+        "tr": "Cumartesi hilesi: Olayları sıraya diz!",
+        "de": "Der Trick am Sabbat: Bring die Ereignisse in die richtige Reihenfolge!"
+      },
+      "items": [
+        {
+          "tr": "Allah cumartesiyi tatil günü yaptı",
+          "de": "Allah macht den Samstag zum Ruhetag"
+        },
+        {
+          "tr": "Balıklar tam cumartesi sürü sürü geldi",
+          "de": "Gerade am Samstag kommen die Fische in Scharen"
+        },
+        {
+          "tr": "Cumartesi ağ ve setlerle önlerini kestiler",
+          "de": "Samstags sperren sie sie mit Netzen und Dämmen ein"
+        },
+        {
+          "tr": "Pazar günü balıkları topladılar",
+          "de": "Sonntags sammeln sie die Fische ein"
+        },
+        {
+          "tr": "“Aşağılık maymunlar olun!”",
+          "de": "„Werdet verächtliche Affen!“"
+        }
+      ],
+      "explain": {
+        "tr": "Kâğıt üzerinde yasak çiğnenmedi – ama Allah’ın emri hileyle dolanıldı. Kutub: Yasağı “bilinen kaypak metodları ile” çiğnediler (bkz. A‘râf 7:163–166).",
+        "de": "Auf dem Papier kein Verstoß – aber Allahs Gebot wurde mit einem Trick umgangen. Qutb: Sie brachen das Gebot „mit ihren bekannten schlüpfrigen Methoden“ (vgl. al-Aʿrâf 7:163–166)."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "“Aşağılık maymunlar olun!” Âlimlerin çoğunluğu (ör. İbn Kesîr) bunu nasıl anlar?",
+        "de": "„Werdet verächtliche Affen!“ Wie versteht das die Mehrheit der Gelehrten (z. B. Ibn Kathîr)?"
+      },
+      "meal": {
+        "tr": "“Andolsun, içinizden Cumartesi yasağını çiğneyenleri bilirsiniz. Onlara ‘Aşağılık maymunlar olun’ dedik.” (65)",
+        "de": "„Und ihr kennt ja diejenigen unter euch, die das Sabbatgebot übertraten. Da sagten Wir zu ihnen: ‚Werdet verächtliche Affen!‘“ (65)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Gerçekten dönüştürüldüler; hadise göre şekli değişen kavmin nesli olmadı",
+            "de": "Sie wurden wirklich verwandelt – laut Hadith hatte dieses Volk keine Nachkommen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Gerçekten dönüştürüldüler; bugünkü bütün maymunlar onların soyundan gelir",
+            "de": "Sie wurden wirklich verwandelt – alle heutigen Affen stammen von ihnen ab"
+          }
+        },
+        {
+          "text": {
+            "tr": "Sadece bir benzetmedir; bütün âlimler bu konuda tamamen aynı fikirdedir",
+            "de": "Es ist nur ein Vergleich – darin sind sich ausnahmslos alle Gelehrten einig"
+          }
+        },
+        {
+          "text": {
+            "tr": "Sadece birkaç günlüğüne maymun gibi davranıp sonra eski hâllerine döndüler",
+            "de": "Sie benahmen sich nur ein paar Tage wie Affen und wurden dann wieder normal"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kutub’a göre bedenen dönüşmeleri şart değildi; içten zaten öyle olmuşlardı. Bu onun görüşü. Biz zahirî anlama ve çoğunluğa uyuyoruz. Peygamber ﷺ şekli değiştirilen kavme nesil verilmediğini bildirdi (Müslim).",
+        "de": "Qutb meint, sie mussten nicht körperlich verwandelt werden – innerlich waren sie es schon. Das ist seine Meinung. Wir halten uns an die wörtliche Bedeutung und die Mehrheit. Der Prophet ﷺ sagte, ein verwandeltes Volk hatte keine Nachkommen (Muslim)."
+      }
+    },
+    {
+      "type": "bucket",
+      "time": 75,
+      "q": {
+        "tr": "Bugünkü “cumartesi hileleri”: Hile mi, yoksa Allah’ın verdiği bir kolaylık mı? Kartları ayır!",
+        "de": "„Sabbat-Tricks“ heute: Trick – oder eine Erleichterung, die Allah gegeben hat? Sortiere die Karten!"
+      },
+      "buckets": [
+        {
+          "label": {
+            "tr": "🎣 Hile",
+            "de": "Trick"
+          },
+          "icon": "🎣"
+        },
+        {
+          "label": {
+            "tr": "🤲 Allah’ın kolaylığı",
+            "de": "Allahs Erleichterung"
+          },
+          "icon": "🤲"
+        }
+      ],
+      "items": [
+        {
+          "text": {
+            "tr": "Zekât gününden hemen önce malı elden çıkarmak",
+            "de": "Kurz vor dem Zakat-Stichtag das Vermögen weggeben"
+          },
+          "bucket": 0
+        },
+        {
+          "text": {
+            "tr": "Ramazan’da sırf oruç tutmamak için yolculuğa çıkmak",
+            "de": "Im Ramadan nur verreisen, um nicht fasten zu müssen"
+          },
+          "bucket": 0
+        },
+        {
+          "text": {
+            "tr": "Faize “helal kredi” adını vermek",
+            "de": "Zinsen einfach „Halal-Kredit“ nennen"
+          },
+          "bucket": 0
+        },
+        {
+          "text": {
+            "tr": "Hasta olunca oruç tutmayıp sonra kaza etmek",
+            "de": "Als Kranker nicht fasten und es später nachholen"
+          },
+          "bucket": 1
+        },
+        {
+          "text": {
+            "tr": "Gerçek bir yolculukta namazı kısaltmak",
+            "de": "Auf einer echten Reise das Gebet verkürzen"
+          },
+          "bucket": 1
+        }
+      ],
+      "explain": {
+        "tr": "Kolaylık, Allah’ın kendisinin verdiği bir ruhsattır. Hile ise emrin şeklini koruyup ruhunu öldürmektir – tıpkı cumartesi günü kurulan ağlar gibi.",
+        "de": "Eine Erleichterung gibt Allah selbst. Ein Trick dagegen hält die äußere Form ein und tötet den Sinn des Gebots – genau wie die Netze am Samstag."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "“Bizimle alay mı ediyorsun?” cevabı neden bu kadar ağırdı?",
+        "de": "Warum war die Antwort „Machst du dich über uns lustig?“ so schlimm?"
+      },
+      "meal": {
+        "tr": "“Hani Musa kavmine: ‘Allah size bir sığır kesmenizi emrediyor’ demişti. Onlar: ‘Bizimle alay mı ediyorsun?’ dediler…” (67)",
+        "de": "„Und als Mûsâ zu seinem Volk sagte: ‚Allah befiehlt euch, eine Kuh zu schlachten.‘ Sie sagten: ‚Machst du dich über uns lustig?‘ …“ (67)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Musa “Allah’ın emri” demişti; onlar onu bununla şaka yapmakla suçladılar",
+            "de": "Mûsâ sagte klar „Allahs Befehl“ – sie warfen ihm vor, damit zu scherzen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü Musa gerçekten şakacı biriydi ve kavmi onun ciddiyetine inanmıyordu",
+            "de": "Weil Mûsâ wirklich oft scherzte und sein Volk ihm deshalb nicht glaubte"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü bu cevabı yüksek sesle ve bütün kavmin önünde bağırarak verdiler",
+            "de": "Weil sie diese Antwort laut und vor dem ganzen Volk geschrien haben"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü o zamanlar sığır kesmek bütün kabilelerde kesinlikle yasaktı",
+            "de": "Weil es damals in allen Stämmen streng verboten war, Kühe zu schlachten"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kutub: Peygamberlerine karşı bir küstahlık. Sanki bir peygamber, hatta Allah’ı tanıyan sıradan bir insan bile Allah’ın adını ve emrini şakaya alırmış gibi! Oysa herhangi bir sığır yeterdi.",
+        "de": "Qutb: Eine Frechheit gegenüber ihrem Propheten. Als ob ein Prophet – ja sogar ein normaler Mensch, der Allah kennt – mit Allahs Namen und Befehl scherzen würde! Dabei hätte irgendeine Kuh genügt."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Musa bu alaya “Cahillerden olmaktan Allah’a sığınırım” diye cevap verdi. Bundan ne öğreniyoruz?",
+        "de": "Mûsâ antwortete auf den Spott: „Ich suche Zuflucht bei Allah davor, einer der Unwissenden zu sein.“ Was lernen wir daraus?"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Allah’a davet eden, alaya alayla değil, yumuşak ve dolaylı bir uyarıyla cevap verir",
+            "de": "Wer zu Allah einlädt, antwortet auf Spott nicht mit Spott, sondern mit sanfter Mahnung"
+          }
+        },
+        {
+          "text": {
+            "tr": "Alay edenlerle hiç konuşmamak ve onları hemen cemaatten çıkarmak gerekir",
+            "de": "Mit Spöttern spricht man gar nicht mehr und wirft sie sofort aus der Gemeinschaft"
+          }
+        },
+        {
+          "text": {
+            "tr": "Alaya en iyi cevap, karşı tarafı herkesin önünde daha sert bir alayla susturmaktır",
+            "de": "Die beste Antwort auf Spott ist, den anderen vor allen mit noch härterem Spott still zu machen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Musa aslında kendisinin cahil olduğunu ve emri yanlış anladığını kabul etti",
+            "de": "Mûsâ gab eigentlich zu, dass er selbst unwissend war und den Befehl falsch verstand"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Musa azarlamıyor. Dolaylı söylüyor: Allah’ın emriyle alay etmek ancak cahillerin işidir. Böylece onları Allah karşısında edebe çağırıyor.",
+        "de": "Mûsâ schimpft nicht. Er sagt es indirekt: Mit Allahs Befehl Spott treiben – das tun nur Unwissende. So ruft er sie zum Anstand vor Allah zurück."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Her seferinde “Bizim için RABBİNE dua et” dediler. Kutub’a göre bu ifadede ne gizli?",
+        "de": "Jedes Mal sagten sie: „Bitte DEINEN Herrn für uns.“ Was steckt laut Qutb in diesem Ausdruck?"
+      },
+      "meal": {
+        "tr": "“Bizim için Rabbine dua et de onun nasıl bir sığır olduğunu bize açıklasın” dediler… (68)",
+        "de": "„Sie sagten: ‚Bitte deinen Herrn für uns, dass Er uns klar macht, was für eine sie ist.‘ …“ (68)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Sanki Allah sadece Musa’nın Rabbiymiş ve mesele onları hiç ilgilendirmiyormuş gibi",
+            "de": "Als ob Allah nur Mûsâs Herr wäre und die Sache sie gar nichts anginge"
+          }
+        },
+        {
+          "text": {
+            "tr": "Musa’ya büyük saygı duydukları ve onu kendilerinden üstün gördükleri için",
+            "de": "Sie hatten großen Respekt vor Mûsâ und sahen ihn als viel höher als sich selbst"
+          }
+        },
+        {
+          "text": {
+            "tr": "O dönemin Arapçasında “Rabbimiz” demek dilbilgisi açısından mümkün değildi",
+            "de": "Im damaligen Sprachgebrauch war „unser Herr“ grammatisch gar nicht möglich"
+          }
+        },
+        {
+          "text": {
+            "tr": "Kendileri de dua ediyorlardı, ama Musa’nın duasını daha hızlı buldukları için",
+            "de": "Sie beteten selbst auch – fanden Mûsâs Gebet aber einfach schneller erhört"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Sorduklarının biçimi bile mesafe ve alay kokuyordu. “Nasıl bir şey?” – Bir sığır! Kimse fazlasını söylememişti.",
+        "de": "Schon die Art zu fragen zeigt Abstand und Spott. „Was für eine?“ – Eine Kuh! Mehr hatte niemand gesagt."
+      }
+    },
+    {
+      "type": "match",
+      "time": 50,
+      "q": {
+        "tr": "Sordukça daralttılar: Her soruya gelen cevabı eşleştir!",
+        "de": "Je mehr sie fragten, desto enger wurde es: Ordne jeder Frage die Antwort zu!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "tr": "“Nasıl bir şey?”",
+            "de": "„Was für eine?“"
+          },
+          "right": {
+            "tr": "ne yaşlı ne genç",
+            "de": "weder alt noch jung"
+          }
+        },
+        {
+          "left": {
+            "tr": "“Rengi ne?”",
+            "de": "„Welche Farbe?“"
+          },
+          "right": {
+            "tr": "parlak sarı, bakanın içini açan",
+            "de": "leuchtend gelb, eine Freude für die Augen"
+          }
+        },
+        {
+          "left": {
+            "tr": "“Hepsi birbirine benziyor!”",
+            "de": "„Sie sehen alle gleich aus!“"
+          },
+          "right": {
+            "tr": "boyunduruğa koşulmamış, kusursuz, alacasız",
+            "de": "nie eingespannt, ohne Makel, ohne Fleck"
+          }
+        }
+      ],
+      "explain": {
+        "tr": "Önce herhangi bir sığır yeterdi. Her soruyla seçenekleri daraldı. Kendilerine zorlaştırdılar, Allah da onlara zorlaştırdı (İbn Abbas’tan benzeri rivayet edilir).",
+        "de": "Zuerst hätte irgendeine Kuh genügt. Mit jeder Frage wurde die Auswahl kleiner. Sie machten es sich schwer, da machte Allah es ihnen schwer (ähnlich von Ibn ʿAbbâs überliefert)."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Bir adam işinin onu harama sürüklediğini biliyor. Sürekli “Tam olarak hangisi haram?”, “Şu durumda da mı?” diye soruyor – ama hiçbir şey değiştirmiyor. Kıssaya göre bu nedir?",
+        "de": "Ein Mann weiß, dass sein Job ihn ins Haram zieht. Er fragt immer weiter: „Was genau ist haram?“, „Gilt das auch, wenn …?“ – ändert aber nichts. Was ist das nach der Geschichte?"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Yapmak için değil, yapmamak için soruyor – tıpkı sığır kıssasındaki gibi",
+            "de": "Er fragt nicht, um zu tun, sondern um nicht tun zu müssen – wie bei der Kuh"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çok dikkatli ve takvalı biri; ne kadar çok sorarsa o kadar sevap alır",
+            "de": "Er ist sehr gewissenhaft – je mehr er fragt, desto mehr Lohn bekommt er"
+          }
+        },
+        {
+          "text": {
+            "tr": "Haklı; kesin cevap gelmeden kimse hiçbir şeyi değiştirmek zorunda değil",
+            "de": "Er hat recht – solange keine ganz sichere Antwort da ist, muss niemand etwas ändern"
+          }
+        },
+        {
+          "text": {
+            "tr": "Bu sadece fıkıh âlimlerini ilgilendirir, onun kendi hayatıyla ilgisi yok",
+            "de": "Das betrifft nur Gelehrte – mit seinem eigenen Leben hat es nichts zu tun"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Soru sormak, yapmak için soruluyorsa güzeldir. Peygamber ﷺ: “Sizden öncekiler çok soru sormaları ve peygamberlerine karşı ihtilafa düşmeleri yüzünden helâk oldular” (Buhârî, Müslim). Bkz. Mâide 5:101.",
+        "de": "Fragen ist gut, wenn man fragt, um zu tun. Der Prophet ﷺ: „Die vor euch gingen an ihren vielen Fragen und ihrem Streit mit ihren Propheten zugrunde“ (Bukhârî, Muslim). Vgl. al-Mâʾida 5:101."
+      }
+    },
+    {
+      "type": "tf",
+      "q": {
+        "tr": "“İşte şimdi gerçeği getirdin” sözü, sonunda alçakgönüllü ve minnettar olduklarını gösterir.",
+        "de": "Der Satz „Jetzt hast du die Wahrheit gebracht“ zeigt, dass sie endlich bescheiden und dankbar wurden."
+      },
+      "meal": {
+        "tr": "“…‘İşte şimdi gerçeği getirdin’ dediler. Sonunda onu kestiler, ama neredeyse bunu yapmayacaklardı.” (71)",
+        "de": "„… Sie sagten: ‚Jetzt hast du die Wahrheit gebracht.‘ Da schlachteten sie sie – und beinahe hätten sie es nicht getan.“ (71)"
+      },
+      "answer": false,
+      "explain": {
+        "tr": "Yanlış. Kutub: “Şimdi” mi? Sanki önceki her şey gerçek değilmiş gibi! Ve âyet şöyle biter: “Sonunda onu kestiler, ama neredeyse bunu yapmayacaklardı.”",
+        "de": "Falsch. Qutb: „Jetzt“? Als ob alles davor nicht die Wahrheit gewesen wäre! Und der Vers endet: „Da schlachteten sie sie – und beinahe hätten sie es nicht getan.“"
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Allah ölüyü sığır olmadan da diriltebilirdi. O hâlde sığırın parçası neden vardı?",
+        "de": "Allah hätte den Toten auch ohne die Kuh lebendig machen können. Wozu dann das Stück der Kuh?"
+      },
+      "meal": {
+        "tr": "“Bunun üzerine: ‘Ona (öldürülene) sığırın bir parçasıyla vurun’ dedik. İşte Allah ölüleri böyle diriltir…” (73)",
+        "de": "„Da sagten Wir: ‚Schlagt ihn mit einem Teil von ihr.‘ So macht Allah die Toten lebendig …“ (73)"
+      },
+      "image": "img/keim.svg",
+      "imageAlt": {
+        "tr": "Kuru, çatlak topraktan ışığa doğru yeşeren bir filiz",
+        "de": "Aus trockener, rissiger Erde wächst ein grüner Keim ins Licht"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Sadece bir vesileydi, kudreti görsünler diye – hayat Allah’tandı",
+            "de": "Nur ein äußeres Mittel, damit sie Allahs Macht sehen – das Leben kam von Allah"
+          }
+        },
+        {
+          "text": {
+            "tr": "O sığırın etinde gerçekten ölüleri dirilten gizli bir şifa gücü vardı",
+            "de": "Im Fleisch dieser Kuh steckte wirklich eine geheime Kraft, die Tote heilt"
+          }
+        },
+        {
+          "text": {
+            "tr": "Ölü adam sığırın sahibiydi ve ancak kendi malına dokununca uyanabilirdi",
+            "de": "Der Tote war der Besitzer der Kuh und konnte nur durch sein Eigentum erwachen"
+          }
+        },
+        {
+          "text": {
+            "tr": "Bu, kurban kesmenin dünyadaki her derde deva olduğunu öğretmek içindi",
+            "de": "Es sollte zeigen, dass ein Opfertier gegen jedes Problem auf der Welt hilft"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kutub: O parçada ne hayat ne güç vardı. Bu kudretin nasıl işlediğini bilmiyoruz, sadece sonuçlarını görüyoruz. Ölümle hayat arasındaki mesafe bizim başımızı döndürür – Allah için ise mesafe yoktur.",
+        "de": "Qutb: Das Stück hatte weder Leben noch Kraft. Wie Allahs Macht wirkt, wissen wir nicht – wir sehen nur, was sie bewirkt. Der Abstand zwischen Tod und Leben macht uns schwindelig – für Allah gibt es keinen Abstand."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Cinayet (72. âyet) kıssanın başında değil, en sonunda anlatılıyor. Neden?",
+        "de": "Der Mord (Vers 72) wird nicht am Anfang, sondern erst am Ende erzählt. Warum?"
+      },
+      "meal": {
+        "tr": "“Hani siz bir adam öldürmüştünüz de suçu birbirinize atıyordunuz. Oysa Allah gizlediğinizi ortaya çıkaracaktı.” (72)",
+        "de": "„Und als ihr einen Menschen getötet hattet und euch gegenseitig die Schuld zuschobt. Doch Allah brachte ans Licht, was ihr verborgen hieltet.“ (72)"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Allah, sebebi bilmeden ne kadar itaat edeceklerini sınadı – sebep itaatten sonra geldi",
+            "de": "Allah prüfte, wie weit sie gehorchen, ohne den Grund zu kennen – er kam erst danach"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü cinayet aslında sığır kesildikten çok sonra, ayrı bir zamanda işlenmişti",
+            "de": "Weil der Mord in Wirklichkeit erst lange nach dem Schlachten der Kuh geschah"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü Musa da cinayeti ancak en sonunda tesadüfen öğrenmiş ve şaşırmıştı",
+            "de": "Weil auch Mûsâ erst ganz am Ende zufällig von dem Mord erfahren hatte"
+          }
+        },
+        {
+          "text": {
+            "tr": "Çünkü Kur’an kıssaları hiçbir zaman olayların sırasına göre anlatmaz",
+            "de": "Weil der Koran Geschichten grundsätzlich nie in der richtigen Reihenfolge erzählt"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kutub’a göre bu, kıssanın anlatım sanatının bir parçası: merak, Allah’ın çekişmenin dışında kalması (hiç “Musa Rabbine sordu” denmez) ve sonundaki sürpriz.",
+        "de": "Laut Qutb gehört das zur Erzählkunst: Spannung, Allah bleibt außerhalb des Streits (nie heißt es „Mûsâ fragte seinen Herrn“) und die Überraschung am Ende."
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "74. âyet üç çeşit taştan bahsediyor. Asıl mesaj nedir?",
+        "de": "Vers 74 nennt drei Arten von Steinen. Was ist die eigentliche Aussage?"
+      },
+      "meal": {
+        "tr": "“Sonra bunun ardından kalpleriniz katılaştı; taş gibi, hatta daha da katı oldu. Çünkü taşlardan öylesi var ki içinden ırmaklar fışkırır…” (74)",
+        "de": "„Dann wurden eure Herzen danach hart; sie sind wie Steine oder noch härter. Denn es gibt Steine, aus denen Flüsse hervorbrechen …“ (74)"
+      },
+      "image": "img/steine.svg",
+      "imageAlt": {
+        "tr": "Üç taş: birinden ırmak fışkırıyor, biri çatlamış ve su damlıyor, biri yokuştan yuvarlanıyor",
+        "de": "Drei Steine: aus dem ersten bricht ein Fluss, der zweite ist gespalten und tropft, der dritte stürzt einen Hang hinab"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "Taşlar bile su verir ya da korkuyla yuvarlanır – onların kalpleri hiçbirini yapmadı",
+            "de": "Selbst Steine geben Wasser oder stürzen aus Furcht – ihre Herzen taten nichts davon"
+          }
+        },
+        {
+          "text": {
+            "tr": "Allah onlara çölde taşlardan ev yapmalarını ve kuyu kazmalarını emretti",
+            "de": "Allah befahl ihnen, in der Wüste Häuser aus Stein zu bauen und Brunnen zu graben"
+          }
+        },
+        {
+          "text": {
+            "tr": "Taşların kalbi vardır ve insanlar gibi kıyamet günü hesaba çekilecektir",
+            "de": "Steine haben ein Herz und werden am Jüngsten Tag wie Menschen gerichtet"
+          }
+        },
+        {
+          "text": {
+            "tr": "Kalp ne kadar sert olursa, insan hayatta o kadar güçlü ve kararlı olur",
+            "de": "Je härter das Herz, desto stärker und entschlossener ist ein Mensch im Leben"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Kurtuluş, mucizeler, af, konuşan bir ölü – bütün bunlardan sonra kalplerinin yumuşaması beklenirdi. Tam tersi oldu. Kutub: “Katı, sert, kuru ve kâfir kalpler bunlar.”",
+        "de": "Rettung, Wunder, Vergebung, ein Toter, der spricht – danach hätte man weiche Herzen erwartet. Das Gegenteil geschah. Qutb: „Harte, trockene, ungläubige Herzen.“"
+      }
+    },
+    {
+      "type": "mc",
+      "q": {
+        "tr": "Hangi âyet BİZİ, onlar gibi kalpleri katılaşanlardan olmaya karşı uyarıyor?",
+        "de": "Welcher Vers warnt UNS davor, so zu werden wie sie, deren Herzen hart wurden?"
+      },
+      "options": [
+        {
+          "text": {
+            "tr": "“İman edenlerin kalplerinin yumuşama zamanı gelmedi mi?” (57:16)",
+            "de": "„Ist es nicht Zeit, dass die Herzen der Gläubigen weich werden …?“ (57:16)"
+          }
+        },
+        {
+          "text": {
+            "tr": "“Bugün sizin için dininizi kemale erdirdim, nimetimi tamamladım.” (5:3)",
+            "de": "„Heute habe Ich euch eure Religion vervollkommnet und Meine Gabe vollendet.“ (5:3)"
+          }
+        },
+        {
+          "text": {
+            "tr": "“Her nefis ölümü tadacaktır; ecirleriniz kıyamet günü ödenecektir.” (3:185)",
+            "de": "„Jede Seele wird den Tod kosten; den vollen Lohn gibt es am Jüngsten Tag.“ (3:185)"
+          }
+        },
+        {
+          "text": {
+            "tr": "“Allah bir nefse ancak gücünün yeteceği kadar yükler.” (2:286)",
+            "de": "„Allah erlegt keiner Seele mehr auf, als sie tragen kann.“ (2:286)"
+          }
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "tr": "Âyetin devamı: “…Daha önce kendilerine kitap verilip de üzerlerinden uzun zaman geçince kalpleri katılaşanlar gibi olmasınlar.” Kendimize soralım: Kalbim en son ne zaman yumuşadı?",
+        "de": "Weiter heißt es: „… und dass sie nicht wie jene sind, denen vorher die Schrift gegeben wurde: Die Zeit wurde ihnen lang, und ihre Herzen wurden hart.“ Unsere Frage: Wann ist mein Herz zuletzt weich geworden?"
+      }
+    }
+  ]
+}

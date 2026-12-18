@@ -58,5 +58,15 @@
       "tr": "Nimetler ve cevaplar",
       "de": "Die Gaben – und die Antworten"
     }
+  },
+  {
+    "id": "w07-bakara-62-74",
+    "file": "w07-bakara-62-74.json",
+    "week": "Woche 7",
+    "ayat": "Bakara 62–74",
+    "title": {
+      "tr": "İman, ahit ve sığır kıssası",
+      "de": "Glaube, Bund und die Kuh"
+    }
   }
 ]
